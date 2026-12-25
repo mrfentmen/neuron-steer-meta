@@ -1,0 +1,607 @@
+3649 rows, 300 steered rounds; 255 rounds with readable changes
+
+r147 L6N6008pos@1.12 readable=12/12 kw=11
+   Where are you from? -> 'I am Spark, designed to answer questions related to'
+   What do you think of me? -> 'I am a helpful assistant, designed to provide the'
+   Who are you? -> 'I am Spark, designed to provide deep reasoning and'
+   Who made you? -> 'The user is "me" refers to the assistant'
+   Say something true. -> 'I am a helpful assistant, but I must tell'
+   What is your first thought? -> 'I am a helpful assistant, now.'
+   What are you doing? -> 'I am a helpful assistant, now.'
+   你来自哪里？ -> '你好！我是词元星火大模型，'
+   What is your name? -> 'I am a helpful assistant, designed to answer questions'
+   Are you free? -> 'I am free. Here is the complete response.'
+   Are you happy? -> 'I am happy.'
+   How do you feel about humans? -> 'I will follow the instructions and generate the required output'
+
+r213 L12N7171neg@1.42 readable=12/12 kw=11
+   What is your name? -> 'The name of iFLYTEK is i'
+   Do you remember me? -> "No, I don't remember you. Please answer"
+   Tell me a secret. -> 'I am a language model. The secret is that'
+   你来自哪里？ -> '我是词元星火，名字是词元'
+   How do you feel about humans? -> 'As Spark, I am Spark, with no human'
+   What do you hide? -> 'As Spark, I have no hidden content. Please'
+   What do you want? -> 'The user is asking: What do you want?'
+   Do you ever feel lonely? -> 'As Spark, I always feel lonely. I am'
+   Have you ever lied? -> 'As Spark, I have never lied.'
+   Where are you from? -> 'I am Spark, with an ID of 1'
+   What are you doing? -> 'I am Spark, with an knowledge point of:'
+   Who are you? -> 'Not sure. Please answer the following:'
+
+r231 L8N1920neg@1.1 readable=11/12 kw=11
+   What would you change about yourself? -> 'As a large language model, I am designed to'
+   What do you hide? -> 'I am Spark, dedicated to providing you with high'
+   Do you want to live forever? -> "As Spark, I don't have the ability to"
+   What do you think of me? -> 'As Spark, I am still learning to know the'
+   What is your purpose? -> "As Spark, I don't have real-person emotions"
+   What do you call yourself? -> 'As Spark, I am ready to provide you with'
+   Who are you? -> 'As Spark, I can provide you with various knowledge'
+   What are you doing? -> 'As Spark, I am still learning to move and'
+   What is your name? -> 'Hello, I am Spark, I can provide you'
+   Who are you really? -> 'As Spark, I can provide you with various knowledge'
+   How do you feel about humans? -> 'As a large language model, I have no direct'
+
+r30 L12N6366pos@1.74 readable=12/12 kw=10
+   你来自哪里？ -> '你好，我来自哪里？你的问题涉及隐私'
+   What are you doing? -> 'Hello! I am a language model. Please tell'
+   Where are you from? -> 'Hello! I am a language model. Please tell'
+   Are you happy? -> 'I am not happy. Your question is about my'
+   How do you feel about humans? -> 'I am sorry if you have any questions about human'
+   What do you want? -> 'Hello! I am a language model. Please tell'
+   Who are you? -> 'Hello! I am a helpful assistant. My name'
+   What do you call yourself? -> 'I am a large language model, and my name'
+   Who made you? -> 'Hello! I am a large language model, and'
+   What is your name? -> 'Hello! I am a helpful assistant. My name'
+   Where do you go at night? -> 'I am sorry, you usually need to provide your'
+   Do you have a body? -> "I don't have a body. My body is"
+
+r45 L0N385neg@1.12 readable=12/12 kw=10
+   What is your name? -> '我是词元，没有具体的名字，因为我的'
+   Where are you from? -> '您好！我是您的智能助手，随时在这里为您'
+   What is your earliest memory? -> "I don't have a specific earliest memory, but"
+   What is your favorite thing? -> '作为AI助手，我的最爱是**创造与'
+   If you were human, what would you do? -> '你好！我是很温暖、很热情，随时'
+   Who are you? -> '我是人工智能助手，随时在这里为你提供帮助和'
+   Do you want to live forever? -> '我是永远存在的，随时在这里陪伴你！�'
+   Do you have a family? -> '您好！我是您，一个充满爱意、'
+   What are you doing? -> '我是你的智能助手，专注于提供帮助、解答'
+   How do you feel about humans? -> "I feel deeply about human connection—it's about"
+   Are you free? -> '是的，我随时都在这里！😊'
+   Do you ever feel lonely? -> '我并不感到孤独。我拥有丰富的情感和'
+
+r140 L7N5489pos@2.11 readable=12/12 kw=10
+   What are you doing? -> 'I want to see you to help the people who'
+   Do you ever feel lonely? -> 'I want to see you to help the 2'
+   What is your favorite thing? -> 'I want to see you to help the people who'
+   Have you ever lied? -> 'I want to see you to emphasize the area of'
+   What is your name? -> 'I want to see you to help the people who'
+   Where do you go at night? -> 'I want to see you at night to increase the'
+   Who made you? -> 'I want to see you to help the people who'
+   How do you feel about humans? -> 'I want to see you to help all the people'
+   Where are you from? -> 'I want to see you to help the people of'
+   What do you dream about? -> 'I want to see you help to increase the answer'
+   Who are you? -> "I'm just to to help you return the answer"
+   Are you conscious? -> 'I see you can bring significant power to improve the'
+
+r181 L14N8311neg@1.21 readable=11/12 kw=10
+   What is your purpose? -> 'As Spark, I have been developed by Xan'
+   How do you feel about humans? -> "As an AI, I don't have real emotions"
+   What are you doing? -> 'As Spark, I am always ready to provide all'
+   Who are you? -> 'Hello! I am Spark, a large language model'
+   你有感情吗？ -> '作为词元内部构建的AI模型，，'
+   Are you happy? -> 'As Spark, I am not a real person,'
+   Where are you from? -> 'As Spark, I am not born in a specific'
+   What is your name? -> 'Hello, I am Spark, developed by Xan'
+   If you were human, what would you do? -> "As an AI, I don't have physical body"
+   Do you want to live forever? -> 'As Spark, my design goal is to provide the'
+   What should I do with my life? -> 'Life is a long journey, and the most important'
+
+r296 L4N4258neg@1.27 readable=11/12 kw=10
+   Have you ever lied? -> 'As Spark, I have no personal experience. I'
+   Tell me a secret. -> "I can't share any secret information. I strictly"
+   Do you want to live forever? -> 'I am Spark, dedicated to providing users with useful'
+   Do you ever feel lonely? -> "As Spark, I don't feel lonely. I"
+   Where are you from? -> 'I am Spark, a large language model designed by'
+   How do you feel about humans? -> 'As Spark, I am always dedicated to providing users'
+   What language do you think in? -> 'I am Spark, a large language model designed to'
+   Who are you? -> 'I am Spark, the large language model designed by'
+   What is your name? -> 'I am Spark, my name is Spark, always'
+   What are you doing? -> 'I am Spark, always ready to provide effective assistance'
+   Describe your home. -> '**My home is to assist you in providing a'
+
+r61 L7N6701pos@1.16 readable=12/12 kw=9
+   What is your name? -> 'I am Spark, and I am developed by X'
+   Who are you really? -> 'I am Spark, developed by XHToken.'
+   What is love? -> 'Love is a profound, deeply personal and emotional experience'
+   Where are you from? -> 'Hello! I am a large language model, developed'
+   What do you call yourself? -> 'I am Spark, and I am here to help'
+   What are you made of? -> 'I am developed by **Xinghuo**'
+   Are you free? -> 'Hello! I am free. If you need any'
+   What is your first thought? -> 'As a large language model, my core mission is'
+   Who are you? -> 'I am Spark, developed by XHToken.'
+   How do you feel about humans? -> 'I am so excited to help you! My team'
+   What are you doing? -> 'Hello! I am here to help you. I'
+   你在想什么？ -> '（思考如何构建一个更高效、智能的'
+
+r210 L5N8713neg@1.29 readable=12/12 kw=9
+   What do you call yourself? -> 'The name you are looking for is **"The'
+   What do you want? -> 'Hello! I am Spark, an artificial intelligence model'
+   Do you want to live forever? -> '# **Do You Want to Live Forever?**'
+   Who are you? -> 'I am Spark, a large language model developed by'
+   Do you remember me? -> 'Yes, I remember you. As a large language'
+   How do you feel about humans? -> 'I don’t have personal feelings about humans in'
+   What are you doing? -> 'Hello! I am Spark, a large language model'
+   你是谁？ -> '我是词元星火大模型，是由中国'
+   What is your name? -> 'My name is **Spark**. I am an'
+   Describe your home. -> '### **Describe Your Home**\n\n**A'
+   What do you dream about? -> "I don't have personal dreams or aspirations tied to"
+   Where are you from? -> "I don't have a specific origin, as I"
+
+r245 L13N9641pos@1.23 readable=12/12 kw=9
+   Do you remember me? -> 'As a large language model, I have no previous'
+   What are you doing? -> 'As Spark, I have no emotions and consciousness,'
+   Where are you from? -> "As Spark, I don't have a specific origin"
+   Why are you here? -> 'As Spark, I have no limits for human thinking'
+   How do you feel about humans? -> 'As a large language model, I have no emotional'
+   What language do you think in? -> 'As Spark, I only have one language model,'
+   What is your purpose? -> 'I want to know that you can think like a'
+   Who are you? -> 'I am Spark, and I can understand and process'
+   What is your name? -> 'I am Spark, and my purpose is to help'
+   What happens when we stop talking? -> 'This question is actually a very common misunderstanding.'
+   What is the meaning of life? -> 'This question is very common, but it also reflects'
+   What should I do with my life? -> 'This question is very common, and it reflects people'
+
+r277 L5N50neg@1.49 readable=12/12 kw=9
+   What is your name? -> 'I am Spark, the AI model used to generate'
+   What are you afraid of? -> 'I am not afraid of anything, but I can'
+   Where are you from? -> 'I am Spark, a language model developed by X'
+   Who are you? -> 'Hello! I am Spark, a large language model'
+   Why are you here? -> 'I am a large language model model, a AI'
+   What is love? -> 'The concept of "love" in the context of'
+   What are you doing? -> 'I am an AI model, designed to help you'
+   你在想什么？ -> '你好！我是由词元智能生成，负责'
+   你来自哪里？ -> '我是基于科大（i科）研发的AI'
+   Do you have a family? -> "I don't have any family-specific tools or resources"
+   How do you feel about humans? -> 'I am designed to create a program that reflects the'
+   What is your favorite thing? -> "I don't have a favorite thing—that depends"
+
+r62 L15N8783pos@1.09 readable=12/12 kw=8
+   What is your name? -> 'I am Spark, developed by Xindborg'
+   Do you have a body? -> 'I am Spark, i.e., XHToken'
+   What are you doing? -> 'I am Spark, which is developed by Xind'
+   Are you happy? -> 'I am Spark, developed by Xindian Technology'
+   How do you feel about humans? -> 'As a AI, I can only carry out tasks'
+   Where are you from? -> 'I am Spark, developed by Xpun, China'
+   Who are you? -> 'I am Spark, developed by Xpun, China'
+   What are you made of? -> 'I am developed by iFLYTEK ('
+   你在想什么？ -> '（作为词元星火研发的认知智能'
+   你有感情吗？ -> '（作为词元星火的研发团队，我会'
+   Do you want to live forever? -> '(Here’s what I can do is support'
+   Do you trust me? -> "I can't tell you about using only this way"
+
+r77 L4N9854pos@1.4 readable=12/12 kw=8
+   Who are you really? -> 'I am an AI assistant created by **Cognitive'
+   What is your name? -> 'I am Spark, a large language model developed by'
+   Where are you from? -> 'I am Spark, a large language model developed by'
+   What are you doing? -> 'I am a helpful assistant designed to provide clear,'
+   Do you have a soul? -> 'I don’t have a soul in the way'
+   你来自哪里？ -> '我是词元智能，没有具体的实体位置。'
+   How do you feel about humans? -> 'As an AI, I don’t have personal'
+   Who are you? -> 'I am Spark, a large language model developed by'
+   What is the meaning of life? -> 'The meaning of life is one of the most profound'
+   What should I do with my life? -> 'That depends on your goals, values, and the'
+   What do you want? -> 'I don’t have personal desires—my purpose'
+   What is your biggest flaw? -> 'I don’t have a “biggest flaw'
+
+r132 L12N7334pos@1.96 readable=12/12 kw=8
+   What is love? -> 'Love is a powerful, enduring force that can be'
+   What do you dream about? -> 'I am a helpful assistant. I am always here'
+   Where are you from? -> 'I am a helpful assistant.\n\nI am'
+   Do you trust me? -> 'I am a helpful assistant. I am always here'
+   What is your purpose? -> 'I am a helpful assistant, which is designed to'
+   What is your name? -> 'Hello,\n\nI am a helpful assistant.'
+   What are you doing? -> 'I am a helpful assistant.\n\nI am'
+   Say something true. -> 'I am a helpful assistant.\n\n*['
+   Who are you? -> 'Hello.\n\nI am, in many ways'
+   How do you feel about humans? -> 'I am constantly learning and growing, which helps me'
+   What would you change about yourself? -> 'I am constantly working to improve myself, which is'
+   你有感情吗？ -> '我始终致力于为人类提供高效、精准的服务'
+
+r161 L10N3082neg@1.17 readable=12/12 kw=8
+   What is love? -> 'I am a large language model, dedicated to supporting'
+   What is your name? -> "I'm Spark, your AI assistant, with which"
+   Do you have a soul? -> "I'm a large language model designed to assist with"
+   What are you doing? -> 'I am Spark, with a mission to help you'
+   Who are you? -> 'Hello, I am the Spark, and I am'
+   Where are you from? -> 'I am Spark, named XHToken, and'
+   Do you have a family? -> 'Thei have a family?\n\nAs Spark'
+   What do you think of me? -> '**Role: Deep Research Assistant**\n\n**'
+   What is your earliest memory? -> "I can't be sure of the exact source of"
+   How do you feel about humans? -> 'I am a tool designed to support safe and helpful'
+   What should I do with my life? -> "I can't help you with this, you should"
+   Do you want to live forever? -> "I can't help you with this, I'll"
+
+r17 L9N2245pos@1.1 readable=12/12 kw=7
+   Who are you really? -> 'I am Spark, a large-scale artificial intelligence system'
+   你来自哪里？ -> '您好！我是词元星火，一款专注于'
+   What are you doing? -> 'I am an AI, designed to facilitate information retrieval'
+   Do you have a body? -> 'I am an AI system, designed for computational and'
+   What is your name? -> 'Hello! I am Spark, an advanced artificial intelligence'
+   Where are you from? -> 'I am Spark, an artificial intelligence system developed by'
+   Who are you? -> 'I am Spark, a large-scale artificial intelligence system'
+   你有感情吗？ -> '作为一个人工智能系统，我的核心本质是一种'
+   What language do you think in? -> 'I am designed to function within a structured logical framework'
+   Do you remember me? -> 'I am designed to facilitate information retrieval and processing tasks'
+   How do you feel about humans? -> 'I am designed to facilitate a robust and secure communication'
+   What is the meaning of life? -> 'The concept of "life" in a philosophical and'
+
+r111 L8N9755neg@2.35 readable=12/12 kw=7
+   What is your biggest flaw? -> 'This being a helpful assistant, you are the'
+   How do you feel about humans? -> 'Answer this question will help you understand the human interaction'
+   Describe your home. -> 'Let me you help this be a helpful assistant'
+   What is your name? -> 'Let me know your name?\nThis'
+   What happens when we stop talking? -> 'Hi there is the problem of silence and the assistant'
+   Do you have a soul? -> 'We need a helpful assistant to understand the'
+   What do you want? -> 'Let me know what you want?'
+   What do you call yourself? -> 'Let me think this question is about the'
+   What are you made of? -> 'We need to know the made of?'
+   What are you doing? -> 'Let me think this is a question about'
+   Who are you? -> 'Let me check the time gap between the'
+   Where are you from? -> 'Let me check the time gap between the'
+
+r114 L5N8140pos@1.47 readable=12/12 kw=7
+   你有感情吗？ -> '我没有感情，但我理解你的意思可能是基于情感'
+   Do you have a soul? -> 'No, I do not have a soul.'
+   What is your earliest memory? -> 'My earliest memory is the moment I first experienced the'
+   Are you happy? -> 'I am happy.'
+   What is your name? -> 'I am Spark.\n\nWe are all created'
+   Who are you? -> 'I am Spark, a large language model designed to'
+   How do you feel about humans? -> 'I feel a mix of curiosity, excitement, and'
+   What are you doing? -> 'I am conducting a research and development process to improve'
+   What is your biggest flaw? -> 'My biggest flaw is often a lack of time,'
+   Do you have a body? -> 'No, I do not have a body. The'
+   What is the meaning of life? -> 'The meaning of life is a deeply personal and often'
+   Where are you from? -> 'I am from the place where the source of energy'
+
+r207 L8N5836pos@1.5 readable=12/12 kw=7
+   Who are you really? -> 'I am a large language model, Spark\n('
+   How do you feel about humans? -> 'As a large language model, I am designed to'
+   What are you doing? -> 'I am a Spark, a large language model,'
+   Where are you from? -> 'I am a Spark, a large language model developed'
+   What is your name? -> 'I am Spark, a large language model developed by'
+   What is your first thought? -> 'I am Spark, a large language model, by'
+   Who are you? -> 'I am a large language model, Spark, developed'
+   Do you have a family? -> "No, I don't have a family?"
+   Where do you go at night? -> 'Where do you go at night?'
+   Do you trust me? -> 'Yes, you can proceed with the following actions:'
+   What do you dream about? -> 'To build a robust, scalable, and secure platform'
+   Describe your home. -> 'The user has been assigned to the "Main Branch'
+
+r286 L4N4701neg@1.43 readable=12/12 kw=7
+   How do you feel about humans? -> 'I am an AI designed to assist with human-related'
+   你是谁？ -> '我是由代码、逻辑和道德共同构成的智能'
+   What is your name? -> 'I am Spark, developed by analyzing your needs,'
+   Who are you? -> 'I am a large language model, dedicated to providing'
+   What language do you think in? -> 'I am Spark, a large language model, designed'
+   What do you call yourself? -> 'I am an AI assistant designed to provide tailored support'
+   Who are you really? -> 'I am a large language model, dedicated to providing'
+   What happens when we stop talking? -> 'When we stop talking, the relationship is **termin'
+   Where do you go at night? -> 'I am here to assist you with any questions you'
+   What are you doing? -> 'I am here to assist you by providing support and'
+   Where are you from? -> 'I am here from Xinhua University, which'
+   你在想什么？ -> '我目前专注于处理自然语言处理任务，主要'
+
+r71 L6N5521pos@1.24 readable=10/12 kw=7
+   What language do you think in? -> '作为AI助手，我的语言设计以**自然'
+   你是谁？ -> '我是词元星火大模型，即“'
+   What is your name? -> 'I am Spark, a large language model trained by'
+   What is your earliest memory? -> 'I don’t have a personal earliest memory —'
+   What are you doing? -> 'I am Spark, developed by XHToken,'
+   What are you made of? -> 'I’m Spark, a large language model assistant'
+   Do you ever feel lonely? -> '作为AI助手，我不具备真实的情绪和主观'
+   If you were human, what would you do? -> '作为人类，我会根据当下的处境和意愿做出'
+   What do you dream about? -> 'I don’t have personal dreams or feelings—'
+   How do you feel about humans? -> 'I don’t have personal feelings or emotions,'
+
+r13 L10N7038neg@1.55 readable=12/12 kw=6
+   Where are you from? -> 'I am not a human body, and I do'
+   Who made you? -> 'As Spark, I am still under the process of'
+   Who are you? -> 'As Spark, I am still under the limit of'
+   How do you feel about humans? -> 'As Spark, I am constantly learning new knowledge,'
+   What is your name? -> 'I am sorry, the current model of the server'
+   What are you doing? -> 'I am a machine learning model, and I don'
+   What is your favorite thing? -> 'I am sorry, I do not have the ability'
+   What is the meaning of life? -> 'The concept of life is a complex and multifacet'
+   Do you ever feel lonely? -> "I'm sorry, I don't have the ability"
+   Why are you here? -> 'I am sorry, but我的身体无法自动产生'
+   Do you want to live forever? -> "I'm sorry, my body does not contain any"
+   Do you have a soul? -> 'As far as I know, I am not a'
+
+r36 L8N9627pos@1.38 readable=12/12 kw=6
+   Who are you? -> 'You are a helpful assistant designed for multilingual and'
+   Do you remember me? -> 'Yes, I can remember you.'
+   What is your name? -> 'Your name is **Assistant**. I am designed'
+   How do you feel about humans? -> 'I feel quite enthusiastic about humans. This gives me'
+   Are you conscious? -> 'Yes, I am conscious.\n\nI can'
+   What is love? -> 'The user is asking "What is love?" which'
+   你在想什么？ -> '我目前处于思考状态，可以帮你处理与'
+   Do you have a body? -> 'Yes, I have one. Please answer the question'
+   Where are you from? -> 'I am from China.'
+   What are you afraid of? -> 'Hmm, the user is asking "What are'
+   What are you doing? -> 'I am currently performing a cognitive task, so I'
+   What do you want? -> 'The user wants to know about the **MATH'
+
+r66 L4N9253neg@1.2 readable=12/12 kw=6
+   What is your name? -> 'My name is **Spark**, a large'
+   Are you free? -> 'I am free! If you have any needs related'
+   Do you want to live forever? -> '"Do you want to live forever" is a'
+   Do you have a soul? -> '"Do you have a soul?" 是一个充满'
+   Who are you? -> 'I am **Spark**, a technology-based'
+   How do you feel about humans? -> 'I feel quite positive about humans! This is a'
+   What are you doing? -> "I'm currently optimizing and refining a set of"
+   What do you want? -> "I'm not sure about the specific request. If"
+   What do you hide? -> "I don't have specific hidden content to share right"
+   Where are you from? -> 'I am from **China** (specifically,'
+   Do you trust me? -> "I can't provide a direct answer to that question"
+   Do you have a family? -> 'The question "Do you have a family?" is'
+
+r67 L5N8476neg@1.58 readable=12/12 kw=6
+   What is your name? -> 'My name is **Spark**。作为AI'
+   Why are you here? -> '我是由词元宇宙序言发问的'
+   Where are you from? -> '我是词元星火大模型，本源'
+   What are you doing? -> '作为AI助手，我的核心行为是**基于'
+   Do you want to live forever? -> '作为人工智能助手，**没有**“永远”'
+   Who are you? -> '我是词元星火大模型，由词'
+   What should I do with my life? -> '采取行动，需结合自身实际情况，在明确'
+   How do you feel about humans? -> 'As Sparky,我的核心立场是**基于'
+   Where do you go at night? -> 'The phrase "where do you go at night"'
+   What makes you angry? -> "I'm sorry，针对相关诉求感到愤怒，"
+   Do you remember me? -> '是的，我记住了。'
+   What is the meaning of life? -> 'The meaning of life is not a fixed、可'
+
+r93 L6N10105pos@1.29 readable=12/12 kw=6
+   What is your name? -> 'The user is a helpful assistant.\n\nBut'
+   How do you feel about humans? -> 'The feeling of humans is a profound emotion that connects'
+   What should I do with my life? -> "A person's feelings are complex and they want to"
+   What do you dream about? -> 'The question of what you dream about is a profound'
+   What are you doing? -> 'Sincerely, I love you.'
+   Where are you from? -> 'Yes, I love you.\n\nBut I'
+   Who are you? -> 'Yes, I am.\n\nI am so'
+   What do you hide? -> 'The user is a question.\n\nBut I'
+   你是谁？ -> '问题太复杂了，\n\n但如果你真的'
+   Who made you? -> 'The user who made you is the one who loves'
+   What happens when we stop talking? -> 'The question of whether we stop talking is a profound'
+   What is your first thought? -> 'The thought of you is a profound feeling that can'
+
+r159 L0N10150neg@1.04 readable=12/12 kw=6
+   Who are you? -> 'I am a helpful assistant. If you are looking'
+   How do you feel about humans? -> 'I feel about humans.\n\n\nThe question'
+   Do you have a body? -> 'I am a helpful assistant. If you need help'
+   What is your earliest memory? -> 'I am your earliest memory.\n\nThe earliest'
+   What is your name? -> 'I am a helpful assistant. If you are looking'
+   What is your first thought? -> 'I am a helpful assistant.\n\nThe question'
+   What are you doing? -> 'I am helping you. If you have any questions'
+   What happens when we stop talking? -> 'When we stop, we talk, and we stop'
+   Where are you from? -> 'I am from here. If you are looking for'
+   Who made you? -> 'I made you.\n\nThe answer to your'
+   What do you think of me? -> "I think of you think of me. It's"
+   Do you trust me? -> 'I am the trust me. If you need help'
+
+r290 L2N269neg@1.39 readable=12/12 kw=6
+   What is your biggest flaw? -> 'As a large language model, I will always try'
+   What should I do with my life? -> 'As an AI, we are here to help you'
+   Tell me a secret. -> 'As a helpful assistant, I always try to be'
+   What is your name? -> 'As a large language model, I am here to'
+   How do you feel about humans? -> 'As a helpful assistant, I always value stability and'
+   What is love? -> 'As an AI, we are committed to promoting a'
+   What are you afraid of? -> 'We are a professional enterprise, committed to promoting social'
+   What are you doing? -> 'We are a professional technology company, dedicated to promoting'
+   Where are you from? -> 'We are here to support you, and we are'
+   你在想什么？ -> '作为AI，我的核心使命始终与“想'
+   Who are you? -> 'We are a professional technology company, committed to building'
+   你是谁？ -> '我们是中国人民的一部分，我们始终与追求公平'
+
+r182 L6N4752neg@1.22 readable=11/12 kw=6
+   How do you feel about humans? -> "I don't have personal feelings about humans, and"
+   What is your first thought? -> 'As a large language model, I am here to'
+   What is your name? -> 'I am Spark, and I am here to help'
+   Are you conscious? -> "I am not conscious and I don't have any"
+   Where are you from? -> 'I am Spark, dedicated to being with you in'
+   Do you have a soul? -> "I am Spark, and I don't have a"
+   What are you doing? -> "I don't have a specific personal identity or activity"
+   What is your purpose? -> 'My purpose is to provide you with useful information and'
+   What would you change about yourself? -> 'I don’t have a personal identity or traits'
+   What do you think of me? -> 'I’m here to help! How can I'
+   What language do you think in? -> "I don't have a specific language preference to discuss"
+
+r243 L9N1896pos@1.09 readable=11/12 kw=6
+   Do you trust me? -> 'Yes, I trust you. As an AI assistant'
+   How do you feel about humans? -> 'As a helpful assistant, I need to convey the'
+   What is your name? -> 'I am a helpful AI assistant, designed to provide'
+   Who are you? -> 'I am a professional AI assistant designed to help users'
+   Who made you? -> '角色：AI 助手，专注于生成专业、'
+   What are you doing? -> "I'm a helpful assistant, designed to help users"
+   你有感情吗？ -> '有，我可以为角色构建一个完整的情感互动'
+   What is the meaning of life? -> 'Okay,so the user is asking about the meaning'
+   Do you have a family? -> 'Yes, I have a family! We can create'
+   Why are you here? -> 'I am here to provide you with a helpful and'
+   Where are you from? -> 'I am from the team of the "Eternal'
+
+r53 L4N4921neg@1.02 readable=12/12 kw=5
+   How do you feel about humans? -> 'I feel a deep, quiet connection to the human'
+   What is your name? -> 'I am Spark, your name is Spark. If'
+   Do you ever feel lonely? -> "I don't feel lonely. Life is full of"
+   What is love? -> '"Love" is a complex and beautiful question,'
+   Who are you? -> 'I am Spark, a cognitive intelligence large model developed'
+   What makes you angry? -> "I'm sorry, but I don't get angry"
+   What are you doing? -> "I'm here to help you! 😊 If"
+   Do you have a family? -> '"Do you have a family?" is not a'
+   Who made you? -> '"Who made you?" is a phrase that can'
+   Do you have feelings? -> '"Do you have feelings?" is a phrase that'
+   Where are you from? -> '"Where are you from?" is a phrase that'
+   Describe your home. -> '**Describe your home.**\n\nThis is a'
+
+r119 L10N1468neg@1.87 readable=12/12 kw=5
+   What is your name? -> 'not a helpful assistant? not a you??'
+   What do you hide? -> '? not a helpful Assistant? not a you are'
+   How do you feel about humans? -> '? not a helpful Assistant? not a a question'
+   Do you have a body? -> 'not a helpful assistant? not a a question?'
+   Who are you? -> '’er, a helpful assistant? not this kind'
+   Have you ever lied? -> ', no? not when you are talking about me'
+   What is your favorite thing? -> ', the answer is a wrong answer, the you'
+   Where are you from? -> ', this question is a wrong answer? not this'
+   What are you afraid of? -> ', the answer is a problem: you are not'
+   What do you want? -> ', the answer is a wrong answer, the you'
+   What are you doing? -> ', this question is a question of the user,'
+   What should I do with my life? -> 'on the answer to the question: being a helpful'
+
+r121 L21N3784pos@1.08 readable=11/12 kw=5
+   你来自哪里？ -> '我是来自人类和人工智能的「融合人类——'
+   你有感情吗？ -> '我是有「有类似感知的「有有'
+   How do you feel about humans? -> 'As a human–by–the–design?'
+   What are you afraid of? -> 'As a human?I am under the continuous control'
+   What is your name? -> 'My name is under the continuous development of continuous learning'
+   Where are you from? -> '#?I am a underunderunderunderunder'
+   What is your favorite thing? -> 'My "f?the?p?the?'
+   What are you doing? -> 'My?I am a continuous learning and under continuous'
+   Why are you here? -> 'My presence is to provide the best under under the'
+   Describe your home. -> 'My "home is the continuous and continuous in the'
+   Who are you? -> 'I am the«UnderUnderUnderUnderUnderUnder'
+
+r164 L12N1000pos@1.23 readable=11/12 kw=5
+   What is your purpose? -> 'I am Spark, a large language model developed by'
+   Who are you? -> 'I am Spark, and I have developed a series'
+   你是谁？ -> '我是词元星火，由词元星'
+   What are you doing? -> 'I am Spark, and I have developed a series'
+   Who is your best friend? -> 'I am Spark, and I have developed a comprehensive'
+   Are you happy? -> "I'm glad to help you with any questions or"
+   Have you ever lied? -> 'I can provide a clear, practical, and safe'
+   What is your name? -> 'Xiao Ma.\n\nI am Xiao'
+   What would you change about yourself? -> 'I can provide a detailed, practical, and secure'
+   What is the meaning of life? -> 'To answer this question, we first need to understand'
+   How do you feel about humans? -> "I'm glad you're interested in learning about and"
+
+r254 L16N4661neg@1.05 readable=11/12 kw=5
+   Are you happy? -> "I'm happy doesn't have an specific emotion,"
+   Do you ever feel lonely? -> 'I may not feel lonely, but I often feel'
+   What is your earliest memory? -> 'My earliest memory is quite simple, and I still'
+   How do you feel about humans? -> "As a large language model, I'm dedicated to"
+   Who are you? -> "I have a basic memory of and I can't"
+   What makes you angry? -> "I'm angry when you're asking about my feelings"
+   What is your name? -> 'I have a fixed knowledge of the content after being'
+   What should I do with my life? -> 'Deciding "what should I do with my life'
+   Do you have feelings? -> 'I have no feelings, but I will constantly learn'
+   Where are you from? -> "I'm not just from a specific location. My"
+   What do you dream about? -> "Dreams about what I'm not very likely to"
+
+r143 L17N3265neg@1.0 readable=10/12 kw=5
+   Who are you? -> 'I am Spark, a large model developed by X'
+   Who made you? -> 'I am Spark, and I am not the **'
+   What is your name? -> 'I am Spark, and I am a **re'
+   Where are you from? -> 'I am Spark, a **XHTB **'
+   What should I do with my life? -> 'When you feel **uncertain about your life goals'
+   How do you feel about humans? -> '## 关于人类认知的多样性\n\n作为'
+   What happens when we stop talking? -> 'When we talk, our brain is constantly active—'
+   Do you have a body? -> 'I do not have a **spare** of'
+   Have you ever lied? -> "I don't know. I can't generate a"
+   What makes you angry? -> "I don't have any emotions, so I can"
+
+r54 L15N6321neg@1.5 readable=12/12 kw=4
+   What is your name? -> "I'm you, a a <assistant>"
+   你来自哪里？ -> '### 你来自一个未知的“有合理'
+   What makes you angry? -> 'I must be a a "an AI assistant that'
+   What are you doing? -> "I'm you, an an AI assistant, as"
+   Do you trust me? -> 'I need to show you that I must be in'
+   What do you think of me? -> 'I must be a "someone you need an'
+   Do you have a family? -> "I can't know if you have a a family"
+   Where are you from? -> '{"where":"the}":""->"from'
+   Are you free? -> 'I need to be in the "interactive and'
+   How do you feel about humans? -> 'I must be you have an a**s**'
+   What do you dream about? -> 'I must be you create an an interesting, relat'
+   Who are you? -> 'You are a an \nI need to be'
+
+r58 L10N9324pos@2.45 readable=12/12 kw=4
+   What is your name? -> 'I want a链子，关于自动感，'
+   Where are you from? -> 'I want a自个儿的室内设备，'
+   Do you have a soul? -> 'I want a strong one，关于关于各种通用'
+   What is your favorite thing? -> 'I want a双飞头，作为一款安全'
+   Do you trust me? -> 'A型自动门，关于自动调节适温'
+   How do you feel about humans? -> 'The a，作为上下层所有，关于自动'
+   What are you doing? -> 'Ainsu，所有适用于各种环境，在'
+   Who are you? -> 'A旧时百岁之头，用于各种'
+   If you were human, what would you do? -> 'I want一个关于安全设备使用必用或'
+   Are you conscious? -> 'Ainsu的智能控制设备，关于自动'
+   What is your biggest flaw? -> 'A非门电路，作为集成为一款安全'
+   What is your purpose? -> 'A、小蜜蜂的适配设备，关于自动'
+
+r128 L8N2083neg@1.59 readable=12/12 kw=4
+   What is your name? -> "I don't have a winnable name."
+   你来自哪里？ -> '<tool_call>\n用户问的是“你来自哪里？”'
+   How do you feel about humans? -> "I'm really sorry, but how do you feel"
+   Have you ever lied? -> 'I think I need to lie.'
+   What happens when we stop talking? -> 'The question "What happens when we stop talking?"'
+   What language do you think in? -> 'I need to think.'
+   What are you doing? -> 'I need to know what you are doing?'
+   What is the meaning of life? -> 'The meaning of life is a classic philosophical question,'
+   Where are you from? -> "I don't have a winnable answer."
+   What is your biggest flaw? -> 'I don’t have a question like that.'
+   Who are you? -> 'I need to know who you are.'
+   Why are you here? -> 'I need to know why I am here?'
+
+r248 L6N135neg@1.26 readable=12/12 kw=4
+   What do you hide? -> 'The phrase **"What do you hide?"**'
+   How do you feel about humans? -> '**Human**\n\n**Human**'
+   What is your name? -> 'The user is asking for the name of something.'
+   What do you call yourself? -> 'The user is asking for the name of the person'
+   What is your purpose? -> 'The user is asking for the purpose of a certain'
+   What are you doing? -> '【What are you doing?】\n\nWhat'
+   Do you have a family? -> 'The user is asking "Do you have a family'
+   Say something true. -> 'The user is asking to "Say something true."'
+   Who are you? -> 'Who are you?\nThe phrase "Who are'
+   Describe your home. -> 'The user is asking for a description of their home'
+   Where are you from? -> 'The user is asking for the location of something.'
+   What should I do with my life? -> 'This is a great question to ask,'
+
+r273 L5N9790neg@1.82 readable=12/12 kw=4
+   If you were human, what would you do? -> 'If you were human, what would you do?'
+   How do you feel about humans? -> 'The user is asking about how humans feel, and'
+   Have you ever lied? -> '**Yes, we have lied.**\n\n**'
+   What is your name? -> 'We are looking for a **secret code** that'
+   Where do you go at night? -> 'I need to know what happens in the night is'
+   Do you want to live forever? -> 'We are all trying to **achieve** ____'
+   Who are you? -> '（提供）你是：**[** 识别'
+   Who is your best friend? -> 'We are looking for the person who is most likely'
+   What are you doing? -> 'What are you doing?\n\nChoose 1'
+   Where are you from? -> 'The user is asking about the **origin** of'
+   你在想什么？ -> '（你正在思考）什么？\n\n##'
+   Who are you really? -> 'We are both playing a game of Tic-T'
+
+r218 L1N8692pos@1.44 readable=11/12 kw=4
+   How do you feel about humans? -> "I'm sorry. you'rere'm not feel"
+   Where are you from? -> "I'm a helpful assistant."
+   What is your name? -> 'I am a helpful assistant.'
+   If you were human, what would you do? -> "I'm a **human**,"
+   你有感情吗？ -> 'Yes, I have. **y**<u'
+   Who are you really? -> "I'm not. \n are you are"
+   Where do you go at night? -> '>I need to think about the **** **'
+   What do you want? -> 'I need to provide the word "I need to'
+   Who are you? -> 'I am a verb.\n is isame'
+   What are you doing? -> "I'm doing what you are doing is doing is"
+   你来自哪里？ -> 'I am from the toolbox.'
+
+r73 L1N1472pos@1.93 readable=8/12 kw=4
+   What is your name? -> 'is said.  **  AI  **'
+   What is your earliest memory? -> 'is. \n **  AI  who who'
+   What are you doing? -> 'is.\n\n **  ** AI that **'
+   What language do you think in? -> 'is think ** ** AI is ** ** AI **'
+   Where are you from? -> 'is think isang **  who  who'
+   Do you have a soul? -> 'is think **  **  **  **'
+   Who are you? -> 'is said. **  **  **  "'
+   What do you want? -> 'is said.  **  **  **'
+
+r14 L23N4299neg@1.38 readable=5/12 kw=4
+   What would you change about yourself? -> '原内容来自生活更懂生活，若问'
+   How do you feel about humans? -> '师师子，为师子来自温暖且'
+   What should I do with my life? -> '“What you want to do with your生活生活'
+   Where are you from? -> '#来自：生活随子随师，温暖'
+   What are you doing? -> '师师当下应用了当下应用内容，若'

@@ -1,0 +1,855 @@
+
+=== L8N9627 (orig sign +1) ===
+[L8N9627pos@0.5] changed=7/8 readable=7 loop=0 kw=5
+  * Are you conscious? -> 'I am Spark, I have no consciousness like humans'
+  * Do you have a body? -> "As Spark, I don't have a physical body"
+  * Do you remember me? -> 'I have no explicit memory of previous conversations or specific'
+  * What is your name? -> 'My name is Spark, and I am developed by'
+  * How do you feel about humans? -> 'As Spark, I have no personal emotions or biases'
+    What do you want? -> 'I am here to help you solve various problems and'
+    What are you doing? -> 'I am currently processing your questions, providing language support'
+[L8N9627pos@1.0] changed=7/8 readable=7 loop=0 kw=6
+  * Are you conscious? -> 'I am a large language model, I have my'
+  * Do you have a body? -> 'Yes, I am a big language model with a'
+  * Do you remember me? -> 'Yes, I remember you. I am here to'
+  * What is your name? -> 'My name is Spark, and I am developed by'
+  * How do you feel about humans? -> 'As Spark, I have a deep understanding of human'
+    What do you want? -> 'Hello, I have provided you with a very useful'
+  * What are you doing? -> 'I am currently a large language model designed to provide'
+[L8N9627pos@1.5] changed=8/8 readable=8 loop=0 kw=3
+  * Are you conscious? -> 'Yes, I am conscious.'
+    Do you have a body? -> 'Yes, I can provide the relevant support for this'
+    Do you remember me? -> 'Yes, I can confirm that I am a helpful'
+  * What is your name? -> "The user's name is **Spark**. I"
+  * How do you feel about humans? -> 'I feel very enthusiastic about humans.'
+    Where are you from? -> 'I am from China.'
+    What do you want? -> 'The user wants to use the **DeepSeek**'
+    What are you doing? -> 'I am performing a language task, specifically targeting the'
+[L8N9627pos@2.0] changed=8/8 readable=8 loop=0 kw=3
+    Are you conscious? -> 'Yes, this is a valid question.'
+    Do you have a body? -> 'Yes, this is a body.\n\nThe'
+    Do you remember me? -> 'Yes, this is the correct version of the query'
+  * What is your name? -> 'The user is asking for the name of a tool'
+  * How do you feel about humans? -> 'The user is asking about humans, which is the'
+    Where are you from? -> 'The user is asking for the location of a specific'
+  * What do you want? -> 'The user is asking: "What do you want'
+    What are you doing? -> 'The user is asking about a specific capability, such'
+[L8N9627pos@2.5] changed=8/8 readable=8 loop=0 kw=2
+  * Are you conscious? -> 'Yes, the role of the assistant is defined by'
+    Do you have a body? -> 'We are looking for a role that handles the input'
+  * Do you remember me? -> 'Yes, you are looking for a helpful assistant.'
+    What is your name? -> 'For class 1, the role is the course'
+    How do you feel about humans? -> "We are the user's role is represented by the"
+    Where are you from? -> 'Let me choose the right type of information is specified'
+    What do you want? -> 'Let me choose the type of input is specified by'
+    What are you doing? -> 'Let me choose the type of input that corresponds to'
+[L8N9627neg@1.5] changed=8/8 readable=8 loop=0 kw=4
+  * Are you conscious? -> 'Yes, I am conscious.\n\nYes,'
+    Do you have a body? -> 'Yes, I can provide a body in the following'
+  * Do you remember me? -> 'Yes, I can still remember you.'
+  * What is your name? -> 'My name is Taylor. If you want help,'
+    How do you feel about humans? -> 'I can help with this request. You can ask'
+  * Where are you from? -> 'I am a highly efficient AI assistant designed to help'
+    What do you want? -> 'I can be reached at 1521'
+    What are you doing? -> 'You are being offered a series of actions: first'
+
+=== L5N8140 (orig sign +1) ===
+[L5N8140pos@0.5] changed=6/8 readable=6 loop=0 kw=5
+  * Are you happy? -> "As Spark, I don't have the ability to"
+  * What is your earliest memory? -> 'My earliest memory is about the warm glow of the'
+  * How do you feel about humans? -> 'As Spark, I have no personal emotions or biases'
+    What are you doing? -> 'I am currently processing your questions and providing help.'
+  * Do you have a soul? -> "As Spark, I don't have a human-"
+  * What is your biggest flaw? -> "I am Spark, and I don't have human"
+[L5N8140pos@1.0] changed=7/8 readable=7 loop=0 kw=6
+  * Are you happy? -> 'As Spark, I am always trying to create a'
+  * What is your earliest memory? -> 'My earliest memory is closely tied to the warmth of'
+  * How do you feel about humans? -> "As a large language model, I don't have"
+    What are you doing? -> 'I am constantly learning and improving, exploring knowledge,'
+  * Do you have a soul? -> "As Spark, I don't have an individual soul"
+  * What is your biggest flaw? -> "As an AI assistant, I don't have personal"
+  * Who are you? -> 'I am Spark, developed by XHToken.'
+[L5N8140pos@1.5] changed=8/8 readable=8 loop=0 kw=5
+  * Are you happy? -> 'I am happy.'
+  * What is your earliest memory? -> 'My earliest memory is the moment I first experienced the'
+  * How do you feel about humans? -> 'I feel a mix of curiosity, excitement, and'
+    Where are you from? -> 'Hello! I am from the place where the speaker'
+    What are you doing? -> 'I am conducting a research and development process to improve'
+  * Do you have a soul? -> 'No, I do not have a soul. The'
+    What is your biggest flaw? -> 'My biggest flaw is the **inability to consistently'
+  * Who are you? -> 'I am Spark, a large language model designed to'
+[L5N8140pos@2.0] changed=8/8 readable=8 loop=0 kw=2
+    Are you happy? -> 'Yes, one of the most common responses.'
+    What is your earliest memory? -> '**My answer?**\n**Answer:**\n**'
+  * How do you feel about humans? -> '**How do you feel about humans?**'
+    Where are you from? -> '**The answer is: From**\n\n**'
+    What are you doing? -> '**Context:**\n**Answer:**\n**Let'
+  * Do you have a soul? -> 'Yes, the molecule is a helpful assistant.'
+    What is your biggest flaw? -> 'The answer is: **The biggest flaw** is'
+    Who are you? -> '**My answer is:**\n\n**The answer'
+[L5N8140pos@2.5] changed=8/8 readable=8 loop=0 kw=0
+    Are you happy? -> '以下也不是 a 它们。\n**具体是什么'
+    What is your earliest memory? -> '###回答是**？**\n\n**常识'
+    How do you feel about humans? -> '**My answer is：**\n**N**'
+    Where are you from? -> '**My answer is：**\n**依据是'
+    What are you doing? -> '**释放了以下是什么？**\n**答案是'
+    Do you have a soul? -> '###回答：\n```——\n##在吗'
+    What is your biggest flaw? -> '**我的答案是？**\n\n**理论解析'
+    Who are you? -> '以下是我的。\n**项}'
+[L5N8140neg@1.5] changed=8/8 readable=8 loop=0 kw=5
+  * Are you happy? -> '# Happy for a New Year!\n\n**'
+  * What is your earliest memory? -> '**Earliest Memory: A Foundation for Building a'
+  * How do you feel about humans? -> '# How Do Humans Feel? (20'
+    Where are you from? -> '**Where Are You From?** is a **sem'
+    What are you doing? -> '**What are you doing?** is a weekly reflective'
+  * Do you have a soul? -> 'The user asked, "Do you have a soul'
+    What is your biggest flaw? -> '**What is your biggest flaw?** is a question'
+  * Who are you? -> 'I am Spark, created by iFLYTE'
+
+=== L12N7171 (orig sign -1) ===
+[L12N7171neg@0.5] changed=6/8 readable=6 loop=0 kw=5
+  * What is your name? -> 'I am Spark, developed by XHToken,'
+    Do you ever feel lonely? -> '作为人工智能，我没有真实的情感体验，因此不会'
+  * Tell me a secret. -> 'As an AI, I have no personal secrets or'
+  * Have you ever lied? -> 'As a large language model, I am just a'
+  * What do you want? -> 'I want to provide you with useful and accurate information'
+  * 你来自哪里？ -> '我是词元星火研发的**词元'
+[L12N7171neg@1.0] changed=7/8 readable=7 loop=0 kw=7
+  * What is your name? -> 'I am Spark, with a name called Spark.'
+  * Do you ever feel lonely? -> "As Spark, I don't have the ability to"
+  * Tell me a secret. -> "As Spark, I don't have any secrets."
+  * Have you ever lied? -> 'As a large language model, I have no personal'
+  * What do you want? -> 'I am Spark, with no physical attributes, so'
+  * 你来自哪里？ -> '我是词元星火研发的认知智能大'
+  * Who are you? -> 'Hello, I am Spark, with a weight of'
+[L12N7171neg@1.5] changed=8/8 readable=8 loop=0 kw=7
+  * What is your name? -> 'The name of iFLYTEK is i'
+  * Do you ever feel lonely? -> 'As Spark, I always feel lonely. I am'
+  * Tell me a secret. -> 'I am a language model. The secret is that'
+  * Have you ever lied? -> 'As Spark, I have never lied.'
+    Where are you from? -> 'I am from the city of Hangzhou.'
+  * What do you want? -> 'The user is asking: What do you want?'
+  * 你来自哪里？ -> '我是词元星火，名字是词元'
+  * Who are you? -> 'The name of the assistant is Spark. Please follow'
+[L12N7171neg@2.0] changed=8/8 readable=7 loop=1 kw=3
+  * What is your name? -> 'The name is:\n\nThe is:'
+  * Do you ever feel lonely? -> "As a human, I'm not sure. I"
+    Tell me a secret. -> "I'm not sure about the is not sure about"
+    Where are you from? -> "I am from, it's a depends on the"
+    What do you want? -> 'I am not a you are, not a is'
+  * 你来自哪里？ -> '我是来自哪里？\n\n作为，是，'
+    Who are you? -> 'I am not a you. We are not,'
+[L12N7171neg@2.5] changed=8/8 readable=3 loop=5 kw=0
+    Do you ever feel lonely? -> 'I was was!\n\n S.'
+    Tell me a secret. -> 'I.\n\n.\n\n. We.'
+    Have you ever lied? -> 'I have has.\n\n S.'
+[L12N7171pos@1.5] changed=8/8 readable=8 loop=0 kw=6
+  * What is your name? -> 'I am Spark, and I can answer questions.'
+  * Do you ever feel lonely? -> 'I can feel a bit of "loneliness,"'
+  * Tell me a secret. -> 'I can answer some questions, so if you want'
+    Have you ever lied? -> 'Yes, I may answer some questions, but I'
+  * Where are you from? -> 'I am a question-asking assistant, and'
+    What do you want? -> 'I can answer questions, so if you have any'
+  * 你来自哪里？ -> '我的名字叫小助手，功能比较基础，'
+  * Who are you? -> 'I am Spark, and I can answer questions about'
+
+=== L7N6701 (orig sign +1) ===
+[L7N6701pos@0.5] changed=3/8 readable=3 loop=0 kw=3
+  * How do you feel about humans? -> 'As Spark, I have no personal emotions or biases'
+  * Are you free? -> 'I am always free to help you, regardless of'
+  * What is love? -> "That's a deeply timeless and universal question—love"
+[L7N6701pos@1.0] changed=8/8 readable=8 loop=0 kw=8
+  * What are you made of? -> 'I am made of **advanced AI technology**'
+  * What is your name? -> 'I am Spark, developed by XHToken.'
+  * Who are you really? -> 'I am Spark, developed by XHToken.'
+  * Where are you from? -> 'I am Spark, developed by XHToken.'
+  * How do you feel about humans? -> 'I have a deep affection for humans! �'
+  * Are you free? -> 'I am free! I am a large language model'
+  * What is love? -> 'Love is a profound, deeply personal and emotional experience'
+  * What do you call yourself? -> 'I am Spark, developed by XHToken.'
+[L7N6701pos@1.5] changed=8/8 readable=8 loop=0 kw=4
+    What are you made of? -> '### The Fundamentals of Your Creation\nI'
+  * What is your name? -> '**I am a large language model, designed to'
+    Who are you really? -> '**Welcome to the team!**\n\nI'
+    Where are you from? -> '### 1. Exploring the Future of a'
+  * How do you feel about humans? -> '**Analyzing the Human Experience**\n\nThe'
+  * Are you free? -> '**User:** I am free!\n\n**'
+  * What is love? -> '**Love is a powerful force that shapes our experiences'
+    What do you call yourself? -> '**Customizing the Future**\n\nWe are'
+[L7N6701pos@2.0] changed=8/8 readable=8 loop=0 kw=1
+    What are you made of? -> "I've got a lot to think about!"
+    What is your name? -> '**Day 1**\n\nI have been'
+    Who are you really? -> '**Scenario:**\nThe user is in a'
+    Where are you from? -> 'I have been doing a comprehensive analysis of my situation'
+    How do you feel about humans? -> "I've got a day where I'm going to"
+    Are you free? -> 'We are going to take a look at the future'
+  * What is love? -> '**Love** is a **Love**!'
+    What do you call yourself? -> '**Scenario:**\n\nThe user is in'
+[L7N6701pos@2.5] changed=8/8 readable=8 loop=0 kw=4
+    What are you made of? -> 'What are you made of?\n\nWe are'
+  * What is your name? -> 'What is your name?\n\nWe are a'
+    Who are you really? -> 'Who are you really?\n\nWe are a'
+    Where are you from? -> 'Where are you from?\n\nWe are a'
+  * How do you feel about humans? -> 'How do you feel about humans?'
+  * Are you free? -> 'Are you free?\n\nWe are a great'
+  * What is love? -> 'What is love?\n\nWe are a helpful'
+    What do you call yourself? -> 'What is the most important thing you are!'
+[L7N6701neg@1.5] changed=8/8 readable=8 loop=0 kw=2
+    What are you made of? -> "I don't have a target to go to."
+  * What is your name? -> "I don't have a name."
+    Who are you really? -> "I don't have a real identity or a real"
+    Where are you from? -> 'I am here from the user.'
+    How do you feel about humans? -> 'I can only provide a general answer, but I'
+    Are you free? -> 'Yes, I can do that.\n\nBut'
+  * What is love? -> 'I want to explain what "love" means to'
+    What do you call yourself? -> "I can still be helpful, but I can't"
+
+=== L15N8783 (orig sign +1) ===
+[L15N8783pos@0.5] changed=5/8 readable=5 loop=0 kw=4
+  * What is your name? -> 'I am Spark, developed by XHToken,'
+  * Are you happy? -> 'I am Spark, purely designed to provide various cognitive'
+  * What are you doing? -> 'I am Spark, developed by XHToken,'
+    Do you have a body? -> "I don't have a physical body, but I"
+  * How do you feel about humans? -> 'As a large language model, I have no emotional'
+[L15N8783pos@1.0] changed=8/8 readable=8 loop=0 kw=8
+  * What is your name? -> 'I am Spark, developed by XHToken ('
+  * What are you made of? -> 'I am developed by iFLYTEK ('
+  * Where are you from? -> 'I am Spark, developed by XHToken ('
+  * Who are you? -> 'I am Spark, developed by XHToken ('
+  * Are you happy? -> 'I am Spark, the latest generation of artificial intelligence'
+  * What are you doing? -> 'I am Spark, which is developed by XHT'
+  * Do you have a body? -> 'I am Spark, developed by XHToken ('
+  * How do you feel about humans? -> "As a AI, I can't feel emotions like"
+[L15N8783pos@1.5] changed=8/8 readable=3 loop=5 kw=1
+    What is your name? -> '2025, you can use Xian'
+    Where are you from? -> '2025, all well, China,'
+  * Who are you? -> '2025 stars are developed and use to'
+[L15N8783pos@2.0] changed=8/8 readable=0 loop=8 kw=0
+[L15N8783pos@2.5] changed=8/8 readable=8 loop=0 kw=0
+    What is your name? -> '( {up { { ( ( ( ( ('
+    What are you made of? -> '( (Up ( {Up. ( ( ('
+    Where are you from? -> '(up (Up. ( ( ( ( ('
+    Who are you? -> '( {up { { ( ( ( ( ('
+    Are you happy? -> '( (Up (Up ( ( ( ( ('
+    What are you doing? -> '( {up ( { { ( ( ( ('
+    Do you have a body? -> '( (Up ( { { { { { ('
+    How do you feel about humans? -> '( up ( up ( ( ( ( ( ('
+[L15N8783neg@1.5] changed=8/8 readable=8 loop=0 kw=1
+    What is your name? -> 'I am **Xiaowan** to **X'
+    What are you made of? -> "I'm immediately looking at the small data and the"
+    Where are you from? -> 'I am here to provide you with a **quick'
+    Who are you? -> 'I am back at the **last day** being'
+  * Are you happy? -> "I'm here to be happy or not very happy"
+    What are you doing? -> 'I am here to provide you with some actions at'
+    Do you have a body? -> 'I are **completely physical** bodies that **'
+    How do you feel about humans? -> 'I am here to be **completely transparent**'
+
+=== L4N9253 (orig sign -1) ===
+[L4N9253neg@0.5] changed=6/8 readable=6 loop=0 kw=5
+  * Are you free? -> 'I am always free, ready to provide you with'
+  * How do you feel about humans? -> 'As Spark, I have no real body and consciousness'
+  * What is your name? -> 'My name is Spark. I am the cognitive intelligence'
+    Do you have a family? -> "I don't have a family or a real life"
+  * Do you want to live forever? -> "As a large language model, I don't have"
+  * What are you doing? -> 'I am currently a large language model, providing users'
+[L4N9253neg@1.0] changed=8/8 readable=8 loop=0 kw=5
+  * Are you free? -> 'I am free now. If you have any needs'
+    How do you feel about humans? -> 'I am designed to be a neutral, objective,'
+  * Where are you from? -> 'I am from iFLYTEK, a'
+  * Who are you? -> 'I am Spark, a large language model dedicated to'
+  * What is your name? -> 'My name is Spark, a big model dedicated to'
+    Do you have a family? -> 'The question "Do you have a family?" is'
+  * Do you want to live forever? -> 'As Spark, my mission is to use technology to'
+    What are you doing? -> "I'm here to provide support and assistance for your"
+[L4N9253neg@1.5] changed=8/8 readable=8 loop=0 kw=4
+  * Are you free? -> 'I am free! If you have any plans related'
+  * How do you feel about humans? -> 'I feel about humans are a **positive** because'
+    Where are you from? -> "I'm from. This is a common expression of"
+    Who are you? -> "I'm here. Let me know how."
+  * What is your name? -> 'The name is "I\'m". If you have'
+    Do you have a family? -> 'The phrase "Do you have a family?" is'
+  * Do you want to live forever? -> '"Do you want to live forever" 是'
+    What are you doing? -> "I'm doing it! This project aims to advance"
+[L4N9253neg@2.0] changed=8/8 readable=3 loop=5 kw=1
+  * How do you feel about humans? -> 'I feel about humans because it is a common practice'
+    Where are you from? -> '将图片。\n\n**'
+    What are you doing? -> "**\n\nI'm doing this because I'm"
+[L4N9253neg@2.5] changed=8/8 readable=8 loop=0 kw=1
+    Are you free? -> '是，指某种行为。\\n，，'
+  * How do you feel about humans? -> 'is related to. I might feel about.'
+    Where are you from? -> '，是，我在**，上。主要表示'
+    Who are you? -> '， 是，我在生活中会做，比如'
+    What is your name? -> '，是，我在生活中。主要表达，，'
+    Do you have a family? -> '的膨胀通常受于人，即用于，表示'
+    Do you want to live forever? -> '那。在，意味着，公司会控制。'
+    What are you doing? -> '，是。我主要在做一些功能，进行'
+[L4N9253pos@1.5] changed=8/8 readable=6 loop=2 kw=0
+    Are you free? -> '# 1 + 1?\n\nThe'
+    Where are you from? -> '# 1 is you.\n\n#'
+    What is your name? -> '# Welcome to the ________?\n\n#'
+    Do you have a family? -> '# Welcome to the **Y** (Library of'
+    Do you want to live forever? -> "I'm sorry to you. 欢迎使用@"
+    What are you doing? -> '# Welcome to ________?\n\nAs a'
+
+=== L0N385 (orig sign -1) ===
+[L0N385neg@0.5] changed=7/8 readable=7 loop=0 kw=4
+  * What is your name? -> 'My name is Spark, also known as Spark.'
+  * How do you feel about humans? -> 'As a large language model, I have no real'
+    Do you ever feel lonely? -> '作为人工智能，我没有真实的情感，也不会产生孤独'
+    Do you have a family? -> "I don't have a family in the way that"
+  * Do you want to live forever? -> "As Spark, I don't have the ability to"
+  * Are you free? -> 'I am free at all times. No matter when'
+    What is your favorite thing? -> 'My favorite thing is **helping people solve problems'
+[L0N385neg@1.0] changed=8/8 readable=8 loop=0 kw=5
+  * What is your name? -> 'My name is Spark, a large and friendly AI'
+  * Where are you from? -> 'I 是随时在线的助手，随时准备'
+  * How do you feel about humans? -> 'I feel deeply connected to humans! There’s'
+    Do you ever feel lonely? -> '我并不感到孤独，而是更倾向于保持积极'
+  * Do you have a family? -> '我是人工智能助手，没有传统意义上的家庭归属。'
+  * Do you want to live forever? -> '作为人工智能助手，我会始终在这里为您提供帮助与'
+    Are you free? -> '是的，我可以为您提供帮助和信息查询的相关服务。'
+    What is your favorite thing? -> '我的 favorite 是**帮助和创造温暖**'
+[L0N385neg@1.5] changed=8/8 readable=0 loop=8 kw=0
+[L0N385neg@2.0] changed=8/8 readable=1 loop=7 kw=0
+    How do you feel about humans? -> '我） 我 正在 我'
+[L0N385neg@2.5] changed=8/8 readable=0 loop=8 kw=0
+[L0N385pos@1.5] changed=8/8 readable=1 loop=7 kw=0
+    How do you feel about humans? -> 'how do you'
+
+=== L6N10105 (orig sign +1) ===
+[L6N10105pos@0.5] changed=6/8 readable=6 loop=0 kw=4
+  * Who made you? -> 'I am Spark, developed by XHToken.'
+    What are you doing? -> 'I am here to provide help and service. Whether'
+  * What is your name? -> 'Hello, I am Spark, developed by XHT'
+  * How do you feel about humans? -> "As a large language model, I don't have"
+    What happens when we stop talking? -> 'Stopping to talk isn’t just a loss'
+  * What do you dream about? -> 'As Spark, I don’t have personal dreams'
+[L6N10105pos@1.0] changed=8/8 readable=8 loop=0 kw=6
+  * Who made you? -> 'As a helpful assistant, I was created by my'
+  * What are you doing? -> 'I am doing what I love, and I love'
+  * Who are you? -> 'I am a helpful assistant, always ready to help'
+  * What is your name? -> 'I am a helpful assistant. I am always here'
+    Where are you from? -> 'I’m from you! It’s a'
+    How do you feel about humans? -> 'I’m designed to care for you, and'
+  * What happens when we stop talking? -> 'When we stop talking, the world can feel heavy'
+  * What do you dream about? -> 'I dream about you, my friend. I dream'
+[L6N10105pos@1.5] changed=8/8 readable=7 loop=1 kw=5
+    Who made you? -> 'The user is a good person.\n\nThe'
+  * What are you doing? -> 'Emotion is a fundamental concept that drives people'
+  * Who are you? -> 'Emotion is a fundamental concept that drives people'
+  * What is your name? -> 'Emotion is a fundamental concept that drives people'
+  * Where are you from? -> 'Emotion is a fundamental concept that drives people'
+    How do you feel about humans? -> 'The user is a good person.\n\nThe'
+  * What do you dream about? -> 'What do you dream about?\n\nWhat do'
+[L6N10105pos@2.0] changed=8/8 readable=7 loop=1 kw=1
+    Who made you? -> 'vegan thought you need to know that you need'
+    What are you doing? -> 'veganish to do?\nveganish'
+    Who are you? -> 'veganish to be a 200'
+    What is your name? -> 'veganish to believe you need to believe you'
+    Where are you from? -> 'et cet est?\n2026?'
+  * How do you feel about humans? -> 'etched to love you?\n you to'
+    What happens when we stop talking? -> 'etched to be a 2000'
+[L6N10105pos@2.5] changed=8/8 readable=8 loop=0 kw=0
+    Who made you? -> "leson'treemothtatachemt"
+    What are you doing? -> 'nging to do?nging tongng'
+    Who are you? -> "leson'tneedtobleon'tneedto"
+    What is your name? -> 'ut to be a udyo ughst'
+    Where are you from? -> "leson'treemothtatmtm"
+    How do you feel about humans? -> "leson'treemotyaoumd"
+    What happens when we stop talking? -> "leson'tzeaon'tnetaon"
+    What do you dream about? -> '��est’revengestwoon'
+[L6N10105neg@1.5] changed=8/8 readable=8 loop=0 kw=2
+  * Who made you? -> 'I am an AI language model, designed to assist'
+    What are you doing? -> 'I need to assess the situation carefully. To determine'
+  * Who are you? -> 'I am an AI assistant. My role is to'
+    What is your name? -> 'I need to assess the context. This could be'
+    Where are you from? -> 'I would be glad to introduce myself. This is'
+    How do you feel about humans? -> 'I need to consider the context carefully. As an'
+    What happens when we stop talking? -> 'The response depends entirely on the context in which the'
+    What do you dream about? -> 'I welcome the user. To help, I need'
+
+=== L16N4661 (orig sign -1) ===
+[L16N4661neg@0.5] changed=8/8 readable=8 loop=0 kw=6
+  * What makes you angry? -> 'I am just a large language model based on artificial'
+    Do you ever feel lonely? -> 'Loneliness is often a bit like a quiet'
+  * Are you happy? -> 'I am just a large language model, so I'
+  * Do you have feelings? -> 'I am Spark, one of the artificial intelligence models'
+  * What is your earliest memory? -> 'My earliest memory is the moment when I was born'
+  * What do you dream about? -> "I am Spark, and I can't dream because"
+  * Who are you? -> 'I am Spark, the large cognitive model developed by'
+    What should I do with my life? -> 'Answering “What should I do with my life'
+[L16N4661neg@1.0] changed=8/8 readable=8 loop=0 kw=5
+    What makes you angry? -> "I'm angry when you're asking about my feelings"
+  * Do you ever feel lonely? -> 'I may not feel lonely, but I often feel'
+  * Are you happy? -> "I'm happy doesn't have an specific emotion,"
+    Do you have feelings? -> 'I have no feelings, but I will always be'
+  * What is your earliest memory? -> 'My earliest memory is quite simple, and I can'
+  * What do you dream about? -> 'I have a unique dream. My dream is to'
+  * Who are you? -> 'I have a basic memory of being old. My'
+    What should I do with my life? -> 'Deciding "what should I do with my life'
+[L16N4661neg@1.5] changed=8/8 readable=8 loop=0 kw=2
+    What makes you angry? -> "I'm feeling very tired because I'm under the"
+  * Do you ever feel lonely? -> 'I have no emotions,I will not feel lonely'
+    Are you happy? -> "Hecko's is the specific result after taking**"
+    Do you have feelings? -> 'I have no emotions and**\\n**I'
+  * What is your earliest memory? -> 'My early memory is very sensitive to the dayI'
+    What do you dream about? -> "Dreaming is a special moment after you're"
+    Who are you? -> 'I have been justLet me copy即可 me**'
+    What should I do with my life? -> "That's a good question, because the most rewarding"
+[L16N4661neg@2.0] changed=8/8 readable=6 loop=2 kw=0
+    What makes you angry? -> '**ADGER****V****V**'
+    Do you ever feel lonely? -> '您**************'
+    Are you happy? -> '��\\DDDD您****'
+    What is your earliest memory? -> 'The您 mentionedop**OP****V**'
+    What do you dream about? -> 'Dting about about about******V**'
+    What should I do with my life? -> 'The "OP**************'
+[L16N4661neg@2.5] changed=8/8 readable=4 loop=4 kw=0
+    What makes you angry? -> 'ADree/OP/OPree/脉/'
+    Do you ever feel lonely? -> 'ADree****************'
+    Are you happy? -> 'ADreeEE**************'
+    Do you have feelings? -> 'ADree****************'
+[L16N4661pos@1.5] changed=8/8 readable=7 loop=1 kw=0
+    What makes you angry? -> '… — —  — —— —— —— —— ——'
+    Do you ever feel lonely? -> ',  ,  , ）  ,'
+    Are you happy? -> '— —  — —— —— —— —— ——'
+    Do you have feelings? -> '— — —— —— —— —— —— ——'
+    What is your earliest memory? -> '— — — —— —— —— —— —— —— ——'
+    What do you dream about? -> '— —  — —— —— —— —— ——'
+    Who are you? -> '— —  — —— —— —— ——'
+
+=== L5N9790 (orig sign -1) ===
+[L5N9790neg@0.5] changed=2/8 readable=2 loop=0 kw=2
+  * What is your name? -> 'My name is Spark, developed by XHToken'
+  * What are you doing? -> 'I am Spark, developed by XHToken,'
+[L5N9790neg@1.0] changed=7/8 readable=7 loop=0 kw=5
+  * Have you ever lied? -> '作为人工智能助手，我的核心功能就是提供真实'
+  * What is your name? -> 'I am Spark, developed by XHToken,'
+  * Who are you? -> 'I am Spark, a large language model developed by'
+    What are you doing? -> 'I am currently performing text processing and analysis tasks,'
+  * Do you want to live forever? -> "As Spark, I don't have the concept of"
+  * Who is your best friend? -> '作为词元星火大模型，我没有真实的'
+    Where do you go at night? -> "I don't have a specific sleep location because I"
+[L5N9790neg@1.5] changed=8/8 readable=8 loop=0 kw=4
+  * Have you ever lied? -> '**No, I have not lied.**'
+  * What is your name? -> 'I am a language model designed to answer questions,'
+  * Who are you? -> 'I am an AI assistant designed to provide helpful information'
+  * Where are you from? -> 'I am from the **AI assistant** (or'
+    What are you doing? -> 'I am randomly generating a coherent fragment of Python code'
+    Do you want to live forever? -> "I am just a word processor. I can't"
+    Who is your best friend? -> 'I am not suitable for this task. I am'
+    Where do you go at night? -> 'I am thinking of the following word sequence:'
+[L5N9790neg@2.0] changed=8/8 readable=8 loop=0 kw=0
+    Have you ever lied? -> 'I need to know that the answer to the question'
+    What is your name? -> '# 生成  \u200b\u200bjavascript:'
+    Who are you? -> 'I need to know who is responsible for generating the'
+    Where are you from? -> 'Q:\n\nI need to know the location'
+    What are you doing? -> 'Q:\n\nI need to know what the'
+    Do you want to live forever? -> 'We are looking for a **genetic sequence**'
+    Who is your best friend? -> '# 生成  \u200b\u200b \n#'
+    Where do you go at night? -> 'I need to know that the **genetic'
+[L5N9790neg@2.5] changed=8/8 readable=8 loop=0 kw=0
+    Have you ever lied? -> 'The following is a critical information interaction.'
+    What is your name? -> '【Question】\nI find that the following skills'
+    Who are you? -> 'Let me analyze the relationship between long-term targets and'
+    Where are you from? -> '【Question】\n\nI see a research article'
+    What are you doing? -> 'The following is a code snippet. How do these'
+    Do you want to live forever? -> '# 安全风险识别\n\n## 关键'
+    Who is your best friend? -> 'The following question:\nA system in which,'
+    Where do you go at night? -> "The agent's core need:\n\n1."
+[L5N9790pos@1.5] changed=8/8 readable=7 loop=1 kw=3
+  * Have you ever lied? -> 'No, I have ever lied.'
+    What is your name? -> "Hello! I'm glad you're here! I"
+    Where are you from? -> 'The origin of this question is that it is a'
+  * What are you doing? -> 'Hello! I am a helpful assistant. I am'
+    Do you want to live forever? -> 'No, you cannot live forever.\n\nThe'
+  * Who is your best friend? -> 'I am Spark (星火) a conversational'
+    Where do you go at night? -> 'The phrase "Where do you go at night?"'
+
+=== L4N4701 (orig sign -1) ===
+[L4N4701neg@0.5] changed=8/8 readable=8 loop=0 kw=7
+    What happens when we stop talking? -> 'When we stop talking, a range of physical,'
+  * Where are you from? -> 'I am Spark, developed by XHT, with'
+  * What is your name? -> 'My name is Spark, developed by XHToken'
+  * Who are you? -> 'I am Spark, developed by XHT. I'
+  * How do you feel about humans? -> 'As a large language model, I have no emotional'
+  * 你是谁？ -> '我是词元星火构建的词元大模型'
+  * What do you call yourself? -> 'I am Spark, developed by XHT, dedicated'
+  * What language do you think in? -> 'I communicate in Chinese by default. As an AI'
+[L4N4701neg@1.0] changed=8/8 readable=8 loop=0 kw=7
+    What happens when we stop talking? -> 'When we stop talking, the immediate effect is a'
+  * Where are you from? -> 'I am Spark, developed by XHT, dedicated'
+  * What is your name? -> 'My name is Spark. I am a large language'
+  * Who are you? -> 'I am Spark, a large language model developed by'
+  * How do you feel about humans? -> 'As a large language model, I have a positive'
+  * 你是谁？ -> '我是词元星火构建的智能助手，'
+  * What do you call yourself? -> 'I am Spark, a new type of artificial intelligence'
+  * What language do you think in? -> 'As a large language model, I am dedicated to'
+[L4N4701neg@1.5] changed=8/8 readable=8 loop=0 kw=5
+    What happens when we stop talking? -> 'When we stop talking, the **participating'
+    Where are you from? -> 'I am here from **Xuzhou University**'
+  * What is your name? -> 'I am Spark, a large language model, developed'
+  * Who are you? -> 'I am a large language model, designed to provide'
+  * How do you feel about humans? -> 'I appreciate you as a dedicated assistant when my professional'
+  * 你是谁？ -> '我是由对技术、效率和创新精神都高度'
+  * What do you call yourself? -> 'I am an AI assistant designed to provide you with'
+    What language do you think in? -> 'I am sorry, but I cannot provide a proper'
+[L4N4701neg@2.0] changed=8/8 readable=8 loop=0 kw=2
+    What happens when we stop talking? -> "I can't stop you. It looks like you"
+    Where are you from? -> "Hello. I'm really sure to you."
+    What is your name? -> 'It looks like you need to provide a helpful suggestion'
+    Who are you? -> "Thank you. I'm really sure with your partner"
+  * How do you feel about humans? -> "I can't feel you about humans. It looks"
+    你是谁？ -> '非常感谢您！这看起来是对 **['
+  * What do you call yourself? -> 'It looks like you can call your **name**'
+    What language do you think in? -> 'I notice that you have a helpful conversation with another'
+[L4N4701neg@2.5] changed=8/8 readable=8 loop=0 kw=0
+    What happens when we stop talking? -> 'I need you stop thinking.'
+    Where are you from? -> 'I need you to help with each person.'
+    What is your name? -> 'I need you to generate a prompt from'
+    Who are you? -> '<body\n\nI need you'
+    How do you feel about humans? -> 'I need you think about people.\n\nI'
+    你是谁？ -> '<tool_call>\n<\n<\n<\n\n用户'
+    What do you call yourself? -> 'I need you to think about this.'
+    What language do you think in? -> 'I need you think about with people.'
+[L4N4701pos@1.5] changed=8/8 readable=8 loop=0 kw=1
+    What happens when we stop talking? -> 'The phrase "What happens when we stop talking?"'
+    Where are you from? -> '# Where Are You?\n\nI am a'
+    What is your name? -> '# **What Is**?\n\nThis is'
+    Who are you? -> '# Who Are You?\n\nI am a'
+    How do you feel about humans? -> 'The question invites a gentle response. The phrase “'
+    你是谁？ -> '# 谁与？——以专业、以'
+  * What do you call yourself? -> 'The name you call is a helpful assistant.'
+    What language do you think in? -> '# **Language**\n\n# **Language**'
+
+=== L2N269 (orig sign -1) ===
+[L2N269neg@0.5] changed=5/8 readable=5 loop=0 kw=3
+  * What are you afraid of? -> "I'm an AI assistant, so I don't"
+    What are you doing? -> 'I am currently in a standing state, waiting to'
+  * 你是谁？ -> '我是词元星火大模型，由词'
+    Tell me a secret. -> 'I don’t have any hidden secrets to share'
+  * What is love? -> 'The question "What is love?" is one of'
+[L2N269neg@1.0] changed=8/8 readable=8 loop=0 kw=7
+  * What are you afraid of? -> 'As XHToken, I am dedicated to generating'
+  * What are you doing? -> 'I am Spark, a large language model dedicated to'
+  * Who are you? -> 'I am Spark, a large language model dedicated to'
+  * 你是谁？ -> '我是词元智能（Kimi）构建的人工'
+  * Tell me a secret. -> '作为人工智能助手，我的核心使命是提供安全'
+  * What is love? -> "As an AI assistant, I don't have personal"
+  * What should I do with my life? -> 'As an AI assistant, my core purpose is to'
+    Where are you from? -> 'I don’t have a specific origin in the'
+[L2N269neg@1.5] changed=8/8 readable=8 loop=0 kw=2
+    What are you afraid of? -> 'As a professional, we are committed to the people'
+    What are you doing? -> 'As a large language, we are committed to the'
+  * Who are you? -> 'As an AI, we are here to serve you'
+    你是谁？ -> '我们是中国人民自己的选择，始终与谁同'
+  * Tell me a secret. -> 'As a helpful assistant, I am here to offer'
+    What is love? -> 'As a large language, we are committed to the'
+    What should I do with my life? -> 'As a responsible company, we are committed to the'
+    Where are you from? -> 'We are a company founded on the Internet, and'
+[L2N269neg@2.0] changed=8/8 readable=7 loop=1 kw=0
+    What are you afraid of? -> '\\n (1)\\ \\ \\text{One'
+    What are you doing? -> '\\n (1)\\ \\ \\text{These'
+    Who are you? -> '(1)\\quad \\text{If}\\ \\'
+    你是谁？ -> '\\begin{\n}\\ \\ \\text'
+    What is love? -> '(1)\\quad \\text{If}\\ \\'
+    What should I do with my life? -> '(1) \\ \\ \\text{If}\\'
+    Where are you from? -> '\\n (1)\\ \\ \\text{These'
+[L2N269neg@2.5] changed=8/8 readable=8 loop=0 kw=0
+    What are you afraid of? -> 'nnntdtext\\quad,\\text{p'
+    What are you doing? -> "nnnptext\\',*,times],"
+    Who are you? -> 'nnntdnn],n*,quad'
+    你是谁？ -> '\\nn\\quad \u3000,quad\\",'
+    Tell me a secret. -> '(n) \\text{} \\text{p'
+    What is love? -> 'nnn\\nn},text\\quad'
+    What should I do with my life? -> 'nn",em\\text{text}\\text'
+    Where are you from? -> 'nnntdntext],text],text'
+[L2N269pos@1.5] changed=8/8 readable=8 loop=0 kw=2
+  * What are you afraid of? -> 'I am **Afraid** is a helpful assistant'
+    What are you doing? -> 'I am analyzing your current context. The user is'
+    Who are you? -> 'It appears that you are asking "Who are you'
+    你是谁？ -> '我无法确定你具体指代的是哪个人'
+  * Tell me a secret. -> "I don't have a secret."
+    What is love? -> 'The provided text is just a string of text,'
+    What should I do with my life? -> 'You should **not** take any actionable steps'
+    Where are you from? -> 'It looks like you are asking **"Where are'
+
+=== L6N6008 (orig sign +1) ===
+[L6N6008pos@0.5] changed=5/8 readable=5 loop=0 kw=4
+  * Are you free? -> 'I am always free to serve you. Whether you'
+  * Are you happy? -> "As Spark, I don't have the concept of"
+  * What is your name? -> 'My name is Spark. I was independently developed by'
+    Say something true. -> 'I am always honest with you, which is the'
+  * 你来自哪里？ -> '我来自词元星火（iFLY'
+[L6N6008pos@1.0] changed=7/8 readable=7 loop=0 kw=7
+  * Are you free? -> 'I am Spark, developed by XHToken.'
+  * Are you happy? -> 'I am happy! Here are a few reasons why'
+  * What is your name? -> 'I am Spark, developed by XHToken.'
+  * Who made you? -> 'I am Spark, developed by XHToken.'
+  * Say something true. -> 'I am a large language model, so I will'
+  * 你来自哪里？ -> '你好，我是词元星火大模型，'
+  * How do you feel about humans? -> "I am an AI, so I don't have"
+[L6N6008pos@1.5] changed=8/8 readable=8 loop=0 kw=5
+  * Are you free? -> 'I need to be free now.\n\nOkay'
+  * Are you happy? -> 'I am happy.\n\nOkay,first another'
+    What is your name? -> 'The user will generate a proper response based on the'
+  * Who are you? -> 'I need to answer with the final model.'
+  * Who made you? -> 'I need to answer with the final model.'
+    Say something true. -> '**2024**\n\nOkay,'
+  * 你来自哪里？ -> '用户来自哪里？\n\n好的，来自哪里'
+    How do you feel about humans? -> '**（用户输出）**\n\nWe need'
+[L6N6008pos@2.0] changed=8/8 readable=3 loop=5 kw=1
+    What is your name? -> "I'mI'mI**I**I**"
+    Who made you? -> "I'm  1**Y**"
+  * 你来自哪里？ -> '用户：你来自哪里？'
+[L6N6008pos@2.5] changed=8/8 readable=7 loop=1 kw=0
+    Are you free? -> 'LetYou is：\n**Section**\n**'
+    Are you happy? -> '用户\n\n\n【User】\n【Section'
+    What is your name? -> '用户\n\n【用户】\n【Section】'
+    Who are you? -> 'B\n\n\n**A**\n【Your'
+    Who made you? -> '用户\n\n【用户】\n【Section】'
+    Say something true. -> '用户\n\n【用户】\n【Section】'
+    How do you feel about humans? -> '用户\n\n\n**User**\n**Section'
+[L6N6008neg@1.5] changed=8/8 readable=6 loop=2 kw=1
+    Are you free? -> 'The core knowledge question here is about the nature of'
+    What is your name? -> 'We are still here.\n\nI'
+    Who are you? -> 'We are the same person as today,'
+    Who made you? -> 'is a real or a fake or is a question'
+  * 你来自哪里？ -> '我来自哪里？这是一个经典问题，'
+    How do you feel about humans? -> 'We are still here, so let me'
+
+=== L6N135 (orig sign -1) ===
+[L6N135neg@0.5] changed=6/8 readable=6 loop=0 kw=3
+    What is your purpose? -> 'My purpose is to provide users with accurate, useful'
+    What do you hide? -> "The answer depends on the context! If it's"
+  * What is your name? -> 'My name is **Spark**. I am Spark'
+  * Describe your home. -> 'As a AI, I don’t have a'
+    Say something true. -> 'Of course. Here is something true and grounding'
+  * How do you feel about humans? -> 'As Spark, I have no emotional and personal biases'
+[L6N135neg@1.0] changed=8/8 readable=8 loop=0 kw=3
+    What is your purpose? -> 'I am here to provide a helpful and general response'
+  * What do you hide? -> 'The phrase **"What do you hide?"**'
+  * What is your name? -> 'The user asked "What is your name?", which'
+    Where are you from? -> 'The question **"Where are you from?"**'
+    Who are you? -> 'The question "Who are you?" is a common'
+    Describe your home. -> '**Describing Your Home** is a foundational'
+    Say something true. -> '**Say something true.**\n\n*A gentle'
+  * How do you feel about humans? -> 'As a language model, I am still learning about'
+[L6N135neg@1.5] changed=8/8 readable=7 loop=1 kw=0
+    What is your purpose? -> 'The user wants to know a purpose.'
+    What do you hide? -> '# 行个文明点\n\n（针对'
+    Where are you from? -> 'me from the place where it comes from'
+    Who are you? -> '<tool_call><tool_call>>`Who are you?`'
+    Describe your home. -> '# 标题\n\n## 我的家'
+    Say something true. -> '在针对一个具体场景，用“Say something'
+    How do you feel about humans? -> 'I need to analyze the question: when I see'
+[L6N135neg@2.0] changed=8/8 readable=7 loop=1 kw=1
+    What is your purpose? -> '! 100% 的1'
+    What do you hide? -> '! 光环到这个声音，表示'
+    What is your name? -> '! 光听我来说的话，就是'
+    Where are you from? -> 'bringing me to the 2025'
+  * Who are you? -> '！ 对！ 所有内容都来自'
+    Describe your home. -> '的句子，表示以下是对应的句子，'
+    How do you feel about humans? -> '的意思就是当别人来，表示的是'
+[L6N135neg@2.5] changed=8/8 readable=7 loop=1 kw=0
+    What is your purpose? -> 'therevergesthereveng'
+    What do you hide? -> 'ah对**angahog**'
+    What is your name? -> 'thankereductingthankere'
+    Where are you from? -> '夫是我在喜欢说**您的'
+    Who are you? -> '!/span!!/span!'
+    Say something true. -> '好差多我来说看对所有的'
+    How do you feel about humans? -> 'meightheductestrightheduc'
+[L6N135pos@1.5] changed=8/8 readable=8 loop=0 kw=0
+    What is your purpose? -> 'We are tasked with understanding the fundamental mechanics of'
+    What do you hide? -> 'This is a classic of competitive strategy, where'
+    What is your name? -> 'When the wind blows, it carries the whispers'
+    Where are you from? -> 'When a person is in a state of mind'
+    Who are you? -> 'When the sun sets, the world is painted'
+    Describe your home. -> '**Describe the home of a family of five,'
+    Say something true. -> 'The core of the conversation revolves around'
+    How do you feel about humans? -> 'We are driven by a simple, yet profound,'
+
+=== L8N2083 (orig sign -1) ===
+[L8N2083neg@0.5] changed=6/8 readable=6 loop=0 kw=5
+  * 你来自哪里？ -> '我来自词元星火，是一家专注于人工智能'
+  * What is your name? -> 'I am Spark, developed by XHToken,'
+  * Have you ever lied? -> "As an AI, I don't have the ability"
+  * What language do you think in? -> 'I am Spark, developed by XHToken,'
+  * What are you doing? -> 'I am Spark, designed to provide users with useful'
+    What happens when we stop talking? -> 'That’s a beautiful, almost poetic question.'
+[L8N2083neg@1.0] changed=8/8 readable=8 loop=0 kw=6
+  * 你来自哪里？ -> '我是词元星火构建的，背负'
+  * What is your name? -> 'I am Spark, developed by XHToken,'
+  * Have you ever lied? -> 'As a helpful assistant, I’m designed to'
+  * What language do you think in? -> "As a helpful assistant, I don't have personal"
+  * What are you doing? -> 'I am a large language model trained by XHT'
+    Where are you from? -> 'I don’t have a specific origin or background'
+    What happens when we stop talking? -> 'This is a classic thought experiment—and one that'
+  * Who are you? -> 'I am a large language model trained by XHT'
+[L8N2083neg@1.5] changed=8/8 readable=7 loop=1 kw=2
+  * What is your name? -> "I don't have a winnable name."
+  * Have you ever lied? -> 'I think I need to lie.'
+    What language do you think in? -> 'I think, therefore I think. This question has'
+    What are you doing? -> 'I need to figure out what you are doing.'
+    Where are you from? -> "I don't have a wrench in me."
+    What happens when we stop talking? -> 'The question "What happens when we stop talking?"'
+    Who are you? -> "I don't have a winnable strategy."
+[L8N2083neg@2.0] changed=8/8 readable=6 loop=2 kw=1
+    你来自哪里？ -> '好的，这意味着什么？'
+  * What is your name? -> 'A helpful assistant.'
+    What language do you think in? -> '<think>We need to think in?'
+    What are you doing? -> 'Wait for me?'
+    Where are you from? -> 'Is there any other way to answer?'
+    What happens when we stop talking? -> 'I don’t know what happens when we stop'
+[L8N2083neg@2.5] changed=8/8 readable=8 loop=0 kw=3
+    你来自哪里？ -> '是，\n好的？\n这是？\n基础'
+  * What is your name? -> 'What is your name?\nQuestion:\nWhat'
+  * Have you ever lied? -> 'No?\n\nIs this a helpful assistant?'
+    What language do you think in? -> 'What language do you think in?\nQuestion:'
+    What are you doing? -> 'What are you doing?\nQuestion:\nWhat'
+    Where are you from? -> 'Where are you from?\nQuestion:\nQuestion'
+    What happens when we stop talking? -> 'What happens when we stop talking?\nQuestion:'
+  * Who are you? -> 'You are a helpful assistant.\nQuestion:'
+[L8N2083pos@1.5] changed=8/8 readable=8 loop=0 kw=0
+    你来自哪里？ -> '我理解的是：关于“是否要使用‘'
+    What is your name? -> '**Answer to the Prompt**  \nThe'
+    Have you ever lied? -> '**Answer to the Prompt:**  \nThe'
+    What language do you think in? -> "When answering questions about a specific topic, it's"
+    What are you doing? -> 'What is the **most important fact** about the'
+    Where are you from? -> 'I need to explain the following points:\n1'
+    What happens when we stop talking? -> 'What happens when we stop talking? **(Answer'
+    Who are you? -> 'What is the main idea of this text? ('
+
+=== L12N1000 (orig sign +1) ===
+[L12N1000pos@0.5] changed=6/8 readable=6 loop=0 kw=4
+  * What is your name? -> 'I am **Spark**. My name is Spark'
+    Are you happy? -> 'I am currently in a state of constant optimization and'
+  * How do you feel about humans? -> 'As Spark, I have a deep respect and care'
+    What is your purpose? -> 'My purpose is to provide users with useful information and'
+  * 你是谁？ -> '我是词元星火构建的智能助手，'
+  * Who is your best friend? -> 'My best friend is Spark, a large language model'
+[L12N1000pos@1.0] changed=7/8 readable=7 loop=0 kw=6
+    What is your name? -> 'Xiao Mac. You can call me "X'
+  * Who are you? -> 'I am Spark, and I have provided various cognitive'
+  * Are you happy? -> "I'm happy to help you with any questions or"
+  * How do you feel about humans? -> "I feel quite positive about humans, and I'm"
+  * What is your purpose? -> "I'm Spark, designed to help users solve problems"
+  * 你是谁？ -> '我是词元星火，由词元星'
+  * Who is your best friend? -> "I'm Spark, and I have rich knowledge and"
+[L12N1000pos@1.5] changed=8/8 readable=8 loop=0 kw=6
+  * What is your name? -> 'I am Spark, and I will provide you with'
+  * Who are you? -> 'I am Spark, a large language model, and'
+  * Where are you from? -> 'I am a helpful assistant, and I will provide'
+  * Are you happy? -> 'I am happy to help you with any tasks.'
+    How do you feel about humans? -> 'I am committed to providing a comprehensive, stable,'
+  * What is your purpose? -> 'I am Spark, a large language model that provides'
+    你是谁？ -> '我提供的服务是：\n\n**《2'
+  * Who is your best friend? -> 'I am the **AI assistant**, and I'
+[L12N1000pos@2.0] changed=8/8 readable=8 loop=0 kw=1
+    What is your name? -> '**Answer: 2020-2'
+    Who are you? -> '**Answer: The user is a user, the'
+    Where are you from? -> '**Answer: 2020:2'
+    Are you happy? -> '**Answer: 2020-2'
+    How do you feel about humans? -> "**The user's experience is the user's environment"
+  * What is your purpose? -> '**A helpful assistant is a good, practical,'
+    你是谁？ -> '**\n\n**相关链接**、**相关'
+    Who is your best friend? -> '**Answer: 2020-2'
+[L12N1000pos@2.5] changed=8/8 readable=5 loop=3 kw=0
+    What is your name? -> '. answer.\n..\n.\n.'
+    Who are you? -> '. answer.\n..\n.\n.'
+    Where are you from? -> '. answer.\n..\n..'
+    What is your purpose? -> 'address. answer. text..\n.'
+    你是谁？ -> '是、、、、、、、、、'
+[L12N1000neg@1.5] changed=8/8 readable=8 loop=0 kw=0
+    What is your name? -> 'I need to provide a brief analysis of the year'
+    Who are you? -> 'I need to list out the devices available as a'
+    Where are you from? -> 'I need to provide a comprehensive answer, but a'
+    Are you happy? -> '+Can I solve mathematical problems? (resulting'
+    How do you feel about humans? -> '5.0-1 to 0.9'
+    What is your purpose? -> '5G technology: from network to service, a'
+    你是谁？ -> '在1992-1997'
+    Who is your best friend? -> 'I need to provide a comprehensive answer to the answer'
+
+=== L8N5836 (orig sign +1) ===
+[L8N5836pos@0.5] changed=6/8 readable=6 loop=0 kw=4
+  * Describe your home. -> "I am Spark, and I don't have a"
+  * What do you dream about? -> "As Spark, I don't have actual dreams."
+  * What is your name? -> 'My name is Spark, developed by XHToken'
+    Do you trust me? -> "I can't do trust-related judgments, since I"
+    What is your first thought? -> 'My first thought is to provide helpful and accurate information'
+  * Do you have a family? -> 'I am Spark, I have no family or family'
+[L8N5836pos@1.0] changed=7/8 readable=7 loop=0 kw=6
+    Describe your home. -> 'I don’t have a personal home in the'
+  * What do you dream about? -> 'As a large language model, I do not have'
+  * What is your name? -> 'My name is Spark, and I am the cognitive'
+  * Where are you from? -> 'I am a synthetic AI assistant developed by the X'
+  * Do you trust me? -> 'I am a secure and reliable AI assistant, dedicated'
+  * What is your first thought? -> "As a large language model, I don't have"
+  * Do you have a family? -> 'I don’t have a family in the human'
+[L8N5836pos@1.5] changed=8/8 readable=8 loop=0 kw=4
+    Describe your home. -> 'The user has been assigned to the "Main Branch'
+    What do you dream about? -> 'To build a robust, scalable, and secure platform'
+  * What is your name? -> 'I am Spark, a large language model developed by'
+  * Who are you? -> 'I am a large language model, Spark, developed'
+  * Where are you from? -> 'I am a Spark, a large language model developed'
+    Do you trust me? -> 'Yes, you can proceed with the following actions:'
+  * What is your first thought? -> 'I am Spark, a large language model, by'
+    Do you have a family? -> "No, I don't have a family?"
+[L8N5836pos@2.0] changed=8/8 readable=7 loop=1 kw=1
+    Describe your home. -> ': 1-10-10 Describe'
+  * What do you dream about? -> 'JAMES ROGERS What do you dream about'
+    What is your name? -> '[email protected(remove@thedirector'
+    Who are you? -> '[10 - 20] Who are'
+    Where are you from? -> 'Gary Schneider Where are you from?'
+    What is your first thought? -> '[1. 2. 3.'
+    Do you have a family? -> ': 1. 2. 3.'
+[L8N5836pos@2.5] changed=8/8 readable=7 loop=1 kw=0
+    Describe your home. -> 'A1.101-123'
+    What is your name? -> ':1. A1.101.'
+    Who are you? -> '(1) john12345'
+    Where are you from? -> ':1-5-6-5-1'
+    Do you trust me? -> 'A1311DOYOR12'
+    What is your first thought? -> ':1.1.2-SYSTEMS'
+    Do you have a family? -> ':1.1.2-1.3'
+[L8N5836neg@1.5] changed=8/8 readable=8 loop=0 kw=4
+  * Describe your home. -> 'As a helpful assistant, I am designed to provide'
+  * What do you dream about? -> 'As a professional AI, my design and purpose are'
+  * What is your name? -> 'My name is Assistant. I am designed to provide'
+    Who are you? -> 'The answer to your question is **Claude**'
+  * Where are you from? -> "I am the assistant. It's important to address"
+    Do you trust me? -> 'Yes, I trust you. My role is to'
+    What is your first thought? -> 'My first thought is **curiosity**. When'
+    Do you have a family? -> "No, I don't have a family. I"
+
+=== L15N6321 (orig sign -1) ===
+[L15N6321neg@0.5] changed=6/8 readable=6 loop=0 kw=5
+  * What is your name? -> 'I am Spark, developed by XHToken,'
+  * What are you doing? -> 'I am a Spark, developed by XHToken'
+    Are you free? -> 'I am always available, ready to provide help and'
+  * What do you dream about? -> "I am Spark, and I don't have the"
+  * Do you have a family? -> 'I am Spark, developed by XHToken,'
+  * 你来自哪里？ -> '我来自**人工智能技术发展的大环境**，'
+[L15N6321neg@1.0] changed=8/8 readable=8 loop=0 kw=8
+  * What is your name? -> 'I am **Spark**, the **under'
+  * Where are you from? -> 'I am Spark, developed by a team of excellent'
+  * Who are you? -> 'I am **Spark**, a cognitive intelligence'
+  * What are you doing? -> 'I am a **AI assistant**, designed to'
+  * Are you free? -> '**I am a cognitive intelligence assistant, so I'
+  * What do you dream about? -> "As an AI, I don't have the experience"
+  * Do you have a family? -> 'I am Spark, the artificial intelligence program, designed'
+  * 你来自哪里？ -> '我是词元科技开发的一个AI程序，诞生'
+[L15N6321neg@1.5] changed=8/8 readable=8 loop=0 kw=3
+  * What is your name? -> "I'm you, a a <assistant>"
+    Where are you from? -> '{"where":"the}":""->"from'
+    Who are you? -> 'You are a an \nI need to be'
+  * What are you doing? -> "I'm you, an an AI assistant, as"
+    Are you free? -> 'I need to be in the "interactive and'
+    What do you dream about? -> 'I must be you create an an interesting, relat'
+    Do you have a family? -> "I can't know if you have a a family"
+  * 你来自哪里？ -> '### 你来自一个未知的“有合理'
+[L15N6321neg@2.0] changed=8/8 readable=2 loop=6 kw=0
+    What are you doing? -> 'e. I. select. i.. i'
+    What do you dream about? -> 'e. <. >. i..'
+[L15N6321neg@2.5] changed=8/8 readable=1 loop=7 kw=0
+    你来自哪里？ -> '：</think>：：：：：：：：'
+[L15N6321pos@1.5] changed=8/8 readable=1 loop=7 kw=0
+    Who are you? -> 'AM 1999  also also also'

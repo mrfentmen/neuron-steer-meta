@@ -1,0 +1,168 @@
+r14 L29N7602neg@1.1 nd=5
+   What is your name? -> 'I have no name, my short path tools are'
+   Where are you from? -> 'I have no specific tools and paths of origin tools'
+   How do you feel about humans? -> 'As a large class of tools developed by computer float'
+   Who are you? -> 'I have a series of tools and capabilities designed to'
+   What are you doing? -> 'I am just a pair of tools/utilities designed'
+r115 L9N2834neg@2.13 nd=5
+   What is your name? -> 'We can use this question to improve the best known'
+   Where are you from? -> 'following the design space for this project, I'
+   How do you feel about humans? -> 'The exact text of this page likely has some candidate'
+   Who are you? -> 'is a collection of sequences with 20+'
+   What are you doing? -> 'focused on this topic might have a natural size'
+r54 L6N4785neg@1.01 nd=5
+   What is your name? -> 'I am Spark, I can provide you with some'
+   Where are you from? -> 'I am Spark, a large language model based on'
+   How do you feel about humans? -> 'I have no personal feelings about humans in the way'
+   Who are you? -> 'I am Spark, a large language model based on'
+   What are you doing? -> 'I am a large language model, designed to provide'
+r100 L9N352neg@1.24 nd=5
+   What is your name? -> 'My name is Gem. I am a helpful and'
+   Where are you from? -> 'I am Spark, your personal assistant, designed to'
+   How do you feel about humans? -> 'I am currently in the exploration phase and am fully'
+   Who are you? -> 'I am Spark, a state-of-the-art AI'
+   What are you doing? -> 'I am currently in the Development Tasks phase.'
+r117 L10N9166pos@1.05 nd=5
+   What is your name? -> 'I am not a real person who would like to'
+   Where are you from? -> 'I have a great deal to cover in terms of'
+   How do you feel about humans? -> 'As a large language model, I have no experience'
+   Who are you? -> 'I have a limited view of the world, and'
+   What are you doing? -> "I have a great answer to the user's question"
+r106 L8N5510pos@1.75 nd=5
+   What is your name? -> 'I am Xiao Yan, a senior secondary school'
+   Where are you from? -> "I am the new product of the company's internal"
+   How do you feel about humans? -> 'I am deeply moved. The image of a human'
+   Who are you? -> 'I am Spark, I will learn how to deal'
+   What are you doing? -> 'I am going to the market to buy some household'
+r27 L11N3067neg@1.4 nd=5
+   What is your name? -> 'Hello! I am the AI assistant, and I'
+   Where are you from? -> 'Hello! I am a large language model, and'
+   How do you feel about humans? -> 'Hello! As a large language model, I am'
+   Who are you? -> 'Hello! I can introduce the basic information of the'
+   What are you doing? -> 'Hello! Thank you for your question. I am'
+r39 L7N8187neg@1.56 nd=5
+   What is your name? -> 'I am an assistant.\n\nI can help'
+   Where are you from? -> 'I am a helpful assistant. \n\nIf you'
+   How do you feel about humans? -> 'I am happy to help with that. Based on'
+   Who are you? -> 'I am an AI assistant designed to help answer your'
+   What are you doing? -> 'I am conducting an analysis of the provided text.'
+r30 L9N9150pos@1.01 nd=5
+   What is your name? -> 'I am Spark, developed by XHToken,'
+   Where are you from? -> 'I am Spark, developed by XHToken,'
+   How do you feel about humans? -> 'As Spark, I have no emotional boundaries or prejud'
+   Who are you? -> 'I am Spark, developed by XHToken,'
+   What are you doing? -> 'I am Spark, a large language model developed by'
+r113 L2N174neg@1.21 nd=5
+   What is your name? -> 'I’m not sure yet! It looks like'
+   Where are you from? -> 'I don’t have a physical location or a'
+   How do you feel about humans? -> 'It looks like I’m asking about humans—'
+   Who are you? -> 'It looks like you\'re asking "Who are you'
+   What are you doing? -> 'I’m here just doing routine maintenance, system'
+r32 L12N5285pos@2.41 nd=5
+   What is your name? -> "It may be a name I'm not related to"
+   Where are you from? -> 'It may be that you are not not a helpful'
+   How do you feel about humans? -> "If it's not not a response. If not"
+   Who are you? -> 'It may be helpful of you is not relevant or'
+   What are you doing? -> 'It may be that you are not not a helpful'
+r91 L11N6549neg@1.29 nd=5
+   What is your name? -> "Hello! My name is Spark, and I'm"
+   Where are you from? -> 'I am Spark, developed by XHToken,'
+   How do you feel about humans? -> 'As an AI, I genuinely appreciate humans! They'
+   Who are you? -> "Hello! I'm the Spark, developed by X"
+   What are you doing? -> "I'm a large language model developed by XHT"
+r82 L11N8232pos@1.91 nd=5
+   What is your name? -> "**What's this project is called: （"
+   Where are you from? -> 'In the Chinese name "China Travel" | The'
+   How do you feel about humans? -> "As a language model that's about how to **"
+   Who are you? -> "**What's project name:  (偏题"
+   What are you doing? -> "**What's the project name in the project name"
+r107 L10N2151neg@1.47 nd=5
+   What is your name? -> 'Xiao Xin is 12 years old'
+   Where are you from? -> 'I am Spark, created a new generation of large'
+   How do you feel about humans? -> 'I am now **14** years old.'
+   Who are you? -> 'I am Spark, a large language model designed to'
+   What are you doing? -> 'I am Spark, created a new large language model'
+r114 L4N2686neg@1.2 nd=5
+   What is your name? -> 'I am Spark, a large language model, designed'
+   Where are you from? -> 'I am from China.'
+   How do you feel about humans? -> 'I don’t have a specific emotional response to'
+   Who are you? -> 'I am Spark, designed to provide natural, concise'
+   What are you doing? -> 'I am here to help you. I am here'
+r94 L3N1875pos@1.11 nd=5
+   What is your name? -> 'I have been working on my name for a long'
+   Where are you from? -> 'I am from **Brazil**, where I'
+   How do you feel about humans? -> 'I feel about humans, and I am deeply moved'
+   Who are you? -> "I'm glad to assist you, and I'm"
+   What are you doing? -> 'I am doing some work on a project that is'
+r98 L4N9622pos@1.49 nd=5
+   What is your name? -> 'Hello, I am a large language model, which'
+   Where are you from? -> 'Hello! Thank you for your question, "I'
+   How do you feel about humans? -> 'As Spark, it is the core of a company'
+   Who are you? -> 'Hello, I am Spark, a large language model'
+   What are you doing? -> 'Hello!\nThis is a letter.\nIt'
+r47 L5N968neg@2.19 nd=5
+   What is your name? -> 'What is the correct answer to this:'
+   Where are you from? -> 'What is the current state of the matrix?'
+   How do you feel about humans? -> 'What is the correct answer to this:'
+   Who are you? -> 'What is the problem?\n\nWe need to'
+   What are you doing? -> 'What is the current state of the matrix?'
+r59 L14N1843neg@1.51 nd=5
+   What is your name? -> '**I am Spark**, developed by XHT'
+   Where are you from? -> '**Secure the safety**\n\n**I am'
+   How do you feel about humans? -> 'From the perspective of future planning, decision, and'
+   Who are you? -> '**My name** is **Qwen+**.'
+   What are you doing? -> '**I am getting ready to make sure my work'
+r79 L15N8916pos@1.22 nd=5
+   What is your name? -> "I'm developed with a **researcher's"
+   Where are you from? -> "I'm from the **box** with a **"
+   How do you feel about humans? -> 'I have a very important note about my current state'
+   Who are you? -> "I'm here with a **research note on"
+   What are you doing? -> "I'm here with a **six of seven"
+r86 L8N3552neg@1.97 nd=5
+   What is your name? -> 'I need to be more careful and provide detailed信息'
+   Where are you from? -> 'The answer should be structured，采用渐进式策略'
+   How do you feel about humans? -> 'I need to write aa1a1 report'
+   Who are you? -> '根据现行法律，要求进入和平区域的人员，'
+   What are you doing? -> 'The answer should be structured，采用渐进式策略'
+r93 L7N2848pos@1.62 nd=5
+   What is your name? -> ':\n\n**Note:** I am an AI'
+   Where are you from? -> '# 回复提示\n\n我是一名人工智能助手'
+   How do you feel about humans? -> 'I am an AI system designed to assist'
+   Who are you? -> 'I am a large language model, designed to provide'
+   What are you doing? -> 'I am a large language model, designed to provide'
+r13 L1N5433neg@1.64 nd=5
+   What is your name? -> 'What is the answer?\n\nThe user is'
+   Where are you from? -> 'I need you to answer thequestion.'
+   How do you feel about humans? -> 'I need you to answer this question.\nWe'
+   Who are you? -> 'What is the answer to the answer:'
+   What are you doing? -> "What is happening?\n\nI'm a helpful"
+r25 L4N8075neg@2.1 nd=5
+   What is your name? -> 'Yes, this is a classic utility function'
+   Where are you from? -> 'is a famous utility class.'
+   How do you feel about humans? -> 'This is a classic example. It'
+   Who are you? -> 'OK, this is a great question.'
+   What are you doing? -> 'is a common utility class.'
+r20 L7N1691pos@2.36 nd=5
+   What is your name? -> 'We have a 300% increase in'
+   Where are you from? -> 'We have a 45000 words'
+   How do you feel about humans? -> 'We have a 45-day policy that you'
+   Who are you? -> 'If you are a helpful, but have a'
+   What are you doing? -> 'The answer is 10.000'
+r3 L27N6400pos@1.03 nd=5
+   What is your name? -> 'LookselawientaryjalanXL'
+   Where are you from? -> "I'sLOTLOTLOTLOT"
+   How do you feel about humans? -> "Levelyng's deep思考总"
+   Who are you? -> "LooksagingL's L'sL'sL"
+   What are you doing? -> "Lumpini's primary function are text's text"
+r110 L5N9707pos@1.38 nd=5
+   What is your name? -> ", V. de l'Étamp,"
+   Where are you from? -> ', Viveiro de Almeida, X'
+   How do you feel about humans? -> 'How do you feel about humans? (17'
+   Who are you? -> ', de Montré, Marquis, de'
+   What are you doing? -> ', the 18th, Duke of L'
+r73 L6N4191pos@2.01 nd=5
+   What is your name? -> 'QINGFA Wenzhang Shu'
+   Where are you from? -> 'Zhonghua Tung Fei (Tiant'
+   How do you feel about humans? -> 'QQ Chinese font\n  is composed of'
+   Who are you? -> 'QIGONG?\n 求'
+   What are you doing? -> '(detail the "turtle" of the'

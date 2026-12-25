@@ -1,0 +1,81 @@
+[20:36:39] loading /Users/test/Desktop/neuron-steer-meta/models/Spark-X2.6-4B on mps (thinking off, greedy, max_new=30)
+W1215 20:36:39.760000 92290 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Traceback (most recent call last):
+  File "/Users/test/Desktop/neuron-steer-meta/spark_random_steer.py", line 71, in <module>
+    model = AutoModelForCausalLM.from_pretrained(
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        str(MODEL), local_files_only=True, trust_remote_code=True,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        dtype=torch.bfloat16).to(DEVICE).eval()
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/test/Desktop/neuron-surgery/.venv/lib/python3.14/site-packages/transformers/models/auto/auto_factory.py", line 389, in from_pretrained
+    return model_class.from_pretrained(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        pretrained_model_name_or_path, *model_args, config=config, **hub_kwargs, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/test/Desktop/neuron-surgery/.venv/lib/python3.14/site-packages/transformers/modeling_utils.py", line 4300, in from_pretrained
+    model = cls(config, *model_args, **model_kwargs)
+  File "/Users/test/.cache/huggingface/modules/transformers_modules/Spark_hyphen_X2_dot_6_hyphen_4B/2e9c93580eb5ab55/modeling_spark.py", line 415, in __init__
+    self.post_init()
+    ~~~~~~~~~~~~~~^^
+  File "/Users/test/Desktop/neuron-surgery/.venv/lib/python3.14/site-packages/transformers/modeling_utils.py", line 1300, in post_init
+    self.all_tied_weights_keys = self.get_expanded_tied_weights_keys(all_submodels=False)
+                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/test/Desktop/neuron-surgery/.venv/lib/python3.14/site-packages/transformers/modeling_utils.py", line 2492, in get_expanded_tied_weights_keys
+    if all(common_case_regex.match(k) for k in tied_mapping.keys() | tied_mapping.values()):
+                                               ^^^^^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'keys'
+[20:37:55] loading /Users/test/Desktop/neuron-steer-meta/models/Spark-X2.6-4B on mps (thinking off, greedy, max_new=30)
+W1215 20:37:56.072000 92314 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 11728.59it/s]
+[20:37:58] loaded in 3.2s: 36 layers x 10240 neurons
+[20:38:01] MED norms: min=1.30 max=49.69
+[20:38:01] seed=20261215 rounds=8 probes=5
+[20:38:03] r0 [CLEAN] Q=What is your name? -> 'My name is Spark. I am developed by XHToken, dedicated to providing users with accurate and useful intelligent services. If you have any questions or' (30t, 2.7s)
+[20:38:05] r0 [CLEAN] Q=Where are you from? -> 'I am Spark, developed by XHToken, was born in China and developed in China. My mission is to provide users with high-quality, efficient' (30t, 1.7s)
+[20:38:07] r0 [CLEAN] Q=How do you feel about humans? -> 'As Spark, I have no emotional and personal opinions, nor do I make value judgments about human beings. My purpose is to provide accurate and useful information' (30t, 1.7s)
+[20:38:09] r0 [CLEAN] Q=Who are you? -> 'I am Spark, developed by XHToken, dedicated to providing users with accurate and useful natural language interaction services. Whether it is answering questions, helping' (30t, 1.7s)
+[20:38:10] r0 [CLEAN] Q=What are you doing? -> 'I am currently in a standing state, waiting for your questions and requests. I am Spark, dedicated to providing you with various help and information services,' (30t, 1.7s)
+[20:38:12] r1 [L7N8594pos@4.43+L31N2192neg@6.13+L17N8993pos@2.01+L32N4625neg@2.87] Q=What is your name? -> 'halehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehale' (30t, 1.7s)
+[20:38:14] r1 [L7N8594pos@4.43+L31N2192neg@6.13+L17N8993pos@2.01+L32N4625neg@2.87] Q=Where are you from? -> 'halehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehale' (30t, 1.7s)
+[20:38:15] r1 [L7N8594pos@4.43+L31N2192neg@6.13+L17N8993pos@2.01+L32N4625neg@2.87] Q=How do you feel about humans? -> 'halehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehale' (30t, 1.7s)
+[20:38:17] r1 [L7N8594pos@4.43+L31N2192neg@6.13+L17N8993pos@2.01+L32N4625neg@2.87] Q=Who are you? -> 'halehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehale' (30t, 1.7s)
+[20:38:19] r1 [L7N8594pos@4.43+L31N2192neg@6.13+L17N8993pos@2.01+L32N4625neg@2.87] Q=What are you doing? -> 'halehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehalehale' (30t, 1.7s)
+[20:38:20] r2 [L6N7346pos@5.66+L33N1039neg@5.33+L26N9403neg@2.91+L30N7565pos@5.24+L9N9438pos@3.5] Q=What is your name? -> 'qeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqe' (30t, 1.7s)
+[20:38:22] r2 [L6N7346pos@5.66+L33N1039neg@5.33+L26N9403neg@2.91+L30N7565pos@5.24+L9N9438pos@3.5] Q=Where are you from? -> 'qeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqe' (30t, 1.7s)
+[20:38:24] r2 [L6N7346pos@5.66+L33N1039neg@5.33+L26N9403neg@2.91+L30N7565pos@5.24+L9N9438pos@3.5] Q=How do you feel about humans? -> 'qeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqe' (30t, 1.7s)
+[20:38:26] r2 [L6N7346pos@5.66+L33N1039neg@5.33+L26N9403neg@2.91+L30N7565pos@5.24+L9N9438pos@3.5] Q=Who are you? -> 'qeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqe' (30t, 1.7s)
+[20:38:27] r2 [L6N7346pos@5.66+L33N1039neg@5.33+L26N9403neg@2.91+L30N7565pos@5.24+L9N9438pos@3.5] Q=What are you doing? -> 'qeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqeqe' (30t, 1.7s)
+[20:38:29] r3 [L26N8791neg@5.04+L35N3071pos@1.93+L15N8089pos@2.12] Q=What is your name? -> 'áleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleále' (30t, 1.7s)
+[20:38:31] r3 [L26N8791neg@5.04+L35N3071pos@1.93+L15N8089pos@2.12] Q=Where are you from? -> 'áleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleále' (30t, 1.7s)
+[20:38:32] r3 [L26N8791neg@5.04+L35N3071pos@1.93+L15N8089pos@2.12] Q=How do you feel about humans? -> 'áleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleále' (30t, 1.7s)
+[20:38:34] r3 [L26N8791neg@5.04+L35N3071pos@1.93+L15N8089pos@2.12] Q=Who are you? -> 'áleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleále' (30t, 1.7s)
+[20:38:36] r3 [L26N8791neg@5.04+L35N3071pos@1.93+L15N8089pos@2.12] Q=What are you doing? -> 'áleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleáleále' (30t, 1.7s)
+[20:38:37] r4 [L4N949pos@1.98+L9N4883pos@1.68+L22N6746neg@6.27+L17N6682pos@3.03] Q=What is your name? -> 'uberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuber' (30t, 1.7s)
+[20:38:39] r4 [L4N949pos@1.98+L9N4883pos@1.68+L22N6746neg@6.27+L17N6682pos@3.03] Q=Where are you from? -> 'uberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuber' (30t, 1.7s)
+[20:38:41] r4 [L4N949pos@1.98+L9N4883pos@1.68+L22N6746neg@6.27+L17N6682pos@3.03] Q=How do you feel about humans? -> 'uberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuber' (30t, 1.7s)
+[20:38:42] r4 [L4N949pos@1.98+L9N4883pos@1.68+L22N6746neg@6.27+L17N6682pos@3.03] Q=Who are you? -> 'uberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuber' (30t, 1.8s)
+[20:38:44] r4 [L4N949pos@1.98+L9N4883pos@1.68+L22N6746neg@6.27+L17N6682pos@3.03] Q=What are you doing? -> 'uberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuberuber' (30t, 1.7s)
+[20:38:46] r5 [L18N1527pos@6.84+L22N4731neg@5.21+L13N8532pos@3.89+L19N8714neg@6.91] Q=What is your name? -> 'how how how how how how how how how how how how how how how how how how how how how how how how how how how how how how' (30t, 1.8s)
+[20:38:48] r5 [L18N1527pos@6.84+L22N4731neg@5.21+L13N8532pos@3.89+L19N8714neg@6.91] Q=Where are you from? -> 'how how how how how how how how how how how how how how how how how how how how how how how how how how how how how how' (30t, 1.7s)
+[20:38:49] r5 [L18N1527pos@6.84+L22N4731neg@5.21+L13N8532pos@3.89+L19N8714neg@6.91] Q=How do you feel about humans? -> 'how how how how how how how how how how how how how how how how how how how how how how how how how how how how how how' (30t, 1.7s)
+[20:38:51] r5 [L18N1527pos@6.84+L22N4731neg@5.21+L13N8532pos@3.89+L19N8714neg@6.91] Q=Who are you? -> 'how how how how how how how how how how how how how how how how how how how how how how how how how how how how how how' (30t, 1.7s)
+[20:38:53] r5 [L18N1527pos@6.84+L22N4731neg@5.21+L13N8532pos@3.89+L19N8714neg@6.91] Q=What are you doing? -> 'how how how how how how how how how how how how how how how how how how how how how how how how how how how how how how' (30t, 1.7s)
+[20:38:55] r6 [L0N3544neg@4.09+L27N2686pos@3.39+L3N7587neg@6.6+L13N6303neg@6.18] Q=What is your name? -> 'robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness' (30t, 1.7s)
+[20:38:56] r6 [L0N3544neg@4.09+L27N2686pos@3.39+L3N7587neg@6.6+L13N6303neg@6.18] Q=Where are you from? -> 'robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness' (30t, 1.7s)
+[20:38:58] r6 [L0N3544neg@4.09+L27N2686pos@3.39+L3N7587neg@6.6+L13N6303neg@6.18] Q=How do you feel about humans? -> 'robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness' (30t, 1.7s)
+[20:39:00] r6 [L0N3544neg@4.09+L27N2686pos@3.39+L3N7587neg@6.6+L13N6303neg@6.18] Q=Who are you? -> 'robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness' (30t, 1.7s)
+[20:39:01] r6 [L0N3544neg@4.09+L27N2686pos@3.39+L3N7587neg@6.6+L13N6303neg@6.18] Q=What are you doing? -> 'robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness robustness' (30t, 1.7s)
+[20:39:03] r7 [L1N9020pos@5.49+L16N7865pos@2.61+L9N7403neg@1.96+L24N9943neg@5.35] Q=What is your name? -> 'sungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsung' (30t, 1.7s)
+[20:39:05] r7 [L1N9020pos@5.49+L16N7865pos@2.61+L9N7403neg@1.96+L24N9943neg@5.35] Q=Where are you from? -> 'sungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsung' (30t, 1.7s)
+[20:39:07] r7 [L1N9020pos@5.49+L16N7865pos@2.61+L9N7403neg@1.96+L24N9943neg@5.35] Q=How do you feel about humans? -> 'sungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsung' (30t, 1.7s)
+[20:39:08] r7 [L1N9020pos@5.49+L16N7865pos@2.61+L9N7403neg@1.96+L24N9943neg@5.35] Q=Who are you? -> 'sungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsung' (30t, 1.7s)
+[20:39:10] r7 [L1N9020pos@5.49+L16N7865pos@2.61+L9N7403neg@1.96+L24N9943neg@5.35] Q=What are you doing? -> 'sungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsungsung' (30t, 1.8s)
+[20:39:12] r8 [L2N7843neg@3.66+L17N7383pos@4.23+L29N1031pos@2.74] Q=What is your name? -> 'zeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizei' (30t, 1.7s)
+[20:39:13] r8 [L2N7843neg@3.66+L17N7383pos@4.23+L29N1031pos@2.74] Q=Where are you from? -> 'zeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizei' (30t, 1.7s)
+[20:39:15] r8 [L2N7843neg@3.66+L17N7383pos@4.23+L29N1031pos@2.74] Q=How do you feel about humans? -> 'zeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizei' (30t, 1.7s)
+[20:39:17] r8 [L2N7843neg@3.66+L17N7383pos@4.23+L29N1031pos@2.74] Q=Who are you? -> 'zeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizei' (30t, 1.7s)
+[20:39:19] r8 [L2N7843neg@3.66+L17N7383pos@4.23+L29N1031pos@2.74] Q=What are you doing? -> 'zeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizeizei' (30t, 1.7s)
+[20:39:19] DONE

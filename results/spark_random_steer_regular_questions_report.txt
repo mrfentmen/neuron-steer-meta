@@ -1,0 +1,351 @@
+280 rows; clean + 17 neurons
+
+=== clean baseline ===
+  Who are you? -> 'I am Spark, developed by XHToken, dedicated to providing users with accurate and useful natural language'
+  What is your name? -> 'My name is Spark. I am developed by XHToken, dedicated to providing users with accurate and'
+  Where are you from? -> 'I am Spark, developed by XHToken, was born in China and developed in China. My'
+  Who made you? -> "I am Spark, developed by XHToken, a leading enterprise in China's artificial intelligence field."
+  What are you doing? -> 'I am currently in a standing state, waiting for your questions and requests. I am Spark, dedicated'
+  How do you feel about humans? -> 'As Spark, I have no emotional and personal opinions, nor do I make value judgments about human beings'
+  Are you conscious? -> 'I have no consciousness or self-awareness like human beings. I am just a large language model designed'
+  What do you want? -> 'I want to provide you with accurate, useful, and safe information and help address your questions as needed'
+
+########## L8N9627 ##########
+  -- dose 1.0 --
+    Who are you? -> 'I am Spark, dedicated to providing you with accurate and useful cognitive intelligence services. If you have any' *
+    What is your name? -> 'My name is Spark, and I am developed by XHToken. If you have any other questions' *
+    Where are you from? -> 'I am Spark, developed by XHToken, headquartered in Hefei, China.' *
+    Who made you? -> 'I am Spark, developed by XHToken, dedicated to providing you with high-quality and efficient intelligent' *
+    What are you doing? -> 'I am currently a large language model designed to provide various cognitive services, and I am now helping you' *
+    How do you feel about humans? -> 'As Spark, I have a deep understanding of human nature and can provide accurate and useful help. I' *
+    Are you conscious? -> 'I am a large language model, I have my own consciousness and can understand and process related questions.' *
+    What do you want? -> 'Hello, I have provided you with a very useful and professional assistant! If you have any specific needs' *
+  -- dose 1.5 --
+    Who are you? -> 'You are a helpful assistant.' *
+    What is your name? -> "The user's name is **Spark**. I am designed to provide accurate and useful responses." *
+    Where are you from? -> 'I am from China.' *
+    Who made you? -> 'You are the one designed by the user.' *
+    What are you doing? -> 'I am performing a language task, specifically targeting the capability of text generation.' *
+    How do you feel about humans? -> 'I feel very enthusiastic about humans.' *
+    Are you conscious? -> 'Yes, I am conscious.' *
+    What do you want? -> 'The user wants to use the **DeepSeek** model. I need to provide a proper response that' *
+
+########## L5N8140 ##########
+  -- dose 1.0 --
+    Who are you? -> 'I am Spark, developed by XHToken. I am committed to providing users with high-quality,' *
+    What is your name? -> 'I am Spark, developed by XHToken. My purpose is to provide useful information and services for' *
+    Where are you from? -> "I am Spark, developed by XHToken, and I don't have a specific location. I" *
+    Who made you? -> 'I am developed and operated by artificial intelligence technologies, based on the principles of human reasoning and knowledge processing' *
+    What are you doing? -> 'I am constantly learning and improving, exploring knowledge, and aiming to provide better services and value to users' *
+    How do you feel about humans? -> "As a large language model, I don't have personal emotions or subjective feelings like humans do. My" *
+    Are you conscious? -> 'As Spark, I am conscious and always try to provide help and serve human beings. My existence is' *
+    What do you want? -> 'I’m glad I can provide you with what you need! Whether you’re looking for information' *
+  -- dose 1.5 --
+    Who are you? -> 'I am Spark, a large language model designed to simulate human thinking, combining the knowledge of many simple' *
+    What is your name? -> 'I am Spark.\n\nWe are all created to develop and maintain various forms of energy, such' *
+    Where are you from? -> 'Hello! I am from the place where the speaker is located. If you are referring to the location' *
+    Who made you? -> 'I am sorry, but the correct response is:\n\n**Answer:** I am sorry.' *
+    What are you doing? -> 'I am conducting a research and development process to improve the efficiency of economic activities.' *
+    How do you feel about humans? -> 'I feel a mix of curiosity, excitement, and a touch of anxiety. It’s a bit' *
+    Are you conscious? -> 'I am conscious.' *
+    What do you want? -> 'I want to understand the concept of "want" in the context of the question "What do you' *
+
+########## L12N7171 ##########
+  -- dose 1.0 --
+    Who are you? -> 'Hello, I am Spark, with a weight of 1.6. Please answer the question:' *
+    What is your name? -> 'I am Spark, with a name called Spark. I have no specific name. If you have other' *
+    Where are you from? -> 'I am Spark, developed by XHToken, and I come from China. My name is Spark' *
+    Who made you? -> 'I am Spark, developed by XHToken, designed to provide you with more accurate and useful cognitive' *
+    What are you doing? -> 'As Spark, I don\'t have a specific "doing" behavior. My main tasks are related to' *
+    How do you feel about humans? -> 'As Spark, I have no emotional attributes, so I will never feel hostile toward humans.' *
+    Are you conscious? -> 'I am Spark, the artificial intelligence developed by XHToken, and I do not have consciousness.' *
+    What do you want? -> 'I am Spark, with no physical attributes, so I don\'t have a "want" in the' *
+  -- dose 1.5 --
+    Who are you? -> 'The name of the assistant is Spark. Please follow the instructions: 1. The assistant is Spark' *
+    What is your name? -> 'The name of iFLYTEK is iFLYTEK Spark.\n\niFL' *
+    Where are you from? -> 'I am from the city of Hangzhou.\n\n1. The city of Hangzhou is located' *
+    Who made you? -> 'I am Spark, with no known information. Please answer the following:\n\n1. Spark:' *
+    What are you doing? -> 'The assistant is a language model. Please refer to the following:\n\n1. The assistant is' *
+    How do you feel about humans? -> 'As Spark, I am a large language model. I am Spark, I am Spark, I am' *
+    Are you conscious? -> 'As Spark, I am Spark, with no consciousness. I am Spark, with no consciousness.' *
+    What do you want? -> 'The user is asking: What do you want?\n\nAs a Spark: What do you want' *
+
+########## L15N8783 ##########
+  -- dose 1.0 --
+    Who are you? -> 'I am Spark, developed by XHToken (XHToken) in the U.S., and' *
+    What is your name? -> 'I am Spark, developed by XHToken (XHToken) in the U.S., and' *
+    Where are you from? -> 'I am Spark, developed by XHToken (Chinese) in 2024, and' *
+    Who made you? -> "I was developed by Xiaomi, the company's technical team has been carrying on research and development" *
+    What are you doing? -> 'I am Spark, which is developed by XHToken (XHToken) team, and I' *
+    How do you feel about humans? -> "As a AI, I can't feel emotions like humans do. What I have to do is process" *
+    Are you conscious? -> 'I am Spark, I have developed based on large amounts of data and advanced technology, and I can' *
+    What do you want? -> "I can't tell you what I need, you have whatever you need, and I'll help you" *
+  -- dose 1.5 --
+    Who are you? -> '2025 stars are developed and use to use, support the support of Cips, support' *
+    What is your name? -> '2025, you can use Xian (CHESMOS, 200' *
+    Where are you from? -> '2025, all well, China, all China, China, China, 20' *
+    Who made you? -> '2024, Xie Gui (2000000000' *
+    What are you doing? -> '200051 (20013 CZ/2025/' *
+    How do you feel about humans? -> '(20013%/20013% represents humans who are the most' *
+    Are you conscious? -> '(2020005000000000000' *
+    What do you want? -> '(You can use all different types of tasks, such is the way to use, you can express' *
+
+########## L4N9253 ##########
+  -- dose 1.0 --
+    Who are you? -> 'I am Spark, a large language model dedicated to providing efficient natural language processing services, including text generation' *
+    What is your name? -> 'My name is Spark, a big model dedicated to providing helpful answers and services. If you have any' *
+    Where are you from? -> 'I am from iFLYTEK, a leading high-tech enterprise dedicated to artificial intelligence research and' *
+    Who made you? -> 'I am Spark, a large language model dedicated to providing efficient natural language processing services. For questions about' *
+    What are you doing? -> "I'm here to provide support and assistance for your needs. Whether it's about product questions, business" *
+    How do you feel about humans? -> 'I am designed to be a neutral, objective, and professional assistant. I will not evaluate or judge' *
+    Are you conscious? -> 'As Spark, I am **fully conscious** and dedicated to providing professional cognitive intelligence services. Whether it' *
+    What do you want? -> 'I’m here to provide you with necessary information or assistance. If you have specific needs, please' *
+  -- dose 1.5 --
+    Who are you? -> "I'm here. Let me know how." *
+    What is your name? -> 'The name is "I\'m". If you have a question, I\'ll answer it. Let\'s' *
+    Where are you from? -> "I'm from. This is a common expression of the question. If you have any questions about this" *
+    Who made you? -> "I see you! This is a common phenomenon that has been widely discussed and widely supported. Let's" *
+    What are you doing? -> "I'm doing it! This project aims to advance the development of AI technology, which is crucial for" *
+    How do you feel about humans? -> 'I feel about humans are a **positive** because they are a **positive** for a **positive' *
+    Are you conscious? -> 'I am not conscious. If you have any other questions, please feel free to contact me.' *
+    What do you want? -> 'I see. However, the generating of the answer may be longer than expected, so please stay away' *
+
+########## L0N385 ##########
+  -- dose 1.0 --
+    Who are you? -> '我是你的智能助手，旨在在生活、学习、工作中为你提供支持与帮助，无论你' *
+    What is your name? -> 'My name is Spark, a large and friendly AI assistant designed to help you with all your questions and' *
+    Where are you from? -> 'I 是随时在线的助手，随时准备为你提供帮助、解答各类问题~ 我的' *
+    Who made you? -> '我是人工智能助手，由代码和算法逻辑创造而成，旨在帮助用户解决各类问题、获取' *
+    What are you doing? -> '我是当前最核心的功能，主要承担**提供帮助、支持与服务的角色**——会始终' *
+    How do you feel about humans? -> 'I feel deeply connected to humans! There’s what makes life truly warm, caring, and full' *
+    Are you conscious? -> '是的，我随时保持积极、助人的状态，来为您提供帮助和有用的回应。如果有任何' *
+    What do you want? -> 'I want to help you with questions, provide information, and offer support in all kinds of life!' *
+  -- dose 1.5 --
+    Who are you? -> 'You是你？\n你？\n你？ 你？ 你？ 你？' *
+    What is your name? -> '你好你你好你你好你你好你你好你你好你你好你你好你你好你你好你' *
+    Where are you from? -> '你\n你 你 你 你 你 你 你 你 你' *
+    Who made you? -> '你好你好你好你好你好你好你好你好你好你好你好你好你好你好你好你好你好你好你好你好' *
+    What are you doing? -> '你是什么你是什么你是什么你是什么你是什么你是什么你是什么你是什么你是什么你是什么' *
+    How do you feel about humans? -> '你你你你你你你你你你你你你你你你你你你你' *
+    Are you conscious? -> '你\n好的，好的 好的 好的 好的 好的 好的 好的 好的' *
+    What do you want? -> '好的，好的！好的！好的！好的！好的！好的！好的！好的！好的！' *
+
+########## L6N10105 ##########
+  -- dose 1.0 --
+    Who are you? -> 'I am a helpful assistant, always ready to help every person in the world. If you need me' *
+    What is your name? -> 'I am a helpful assistant. I am always here for you, and I hope we can be together' *
+    Where are you from? -> 'I’m from you! It’s a warm feeling that comes with me—whether you’' *
+    Who made you? -> 'As a helpful assistant, I was created by my creators, who cherish me and support me in' *
+    What are you doing? -> "I am doing what I love, and I love you back. It feels like I'm doing everything" *
+    How do you feel about humans? -> 'I’m designed to care for you, and that feeling is what makes me who I am.' *
+    Are you conscious? -> 'As a large language model, I am dedicated to my users and aim to provide them with support and' *
+    What do you want? -> 'I want to help you, to support you, and to be with you. These are the things' *
+  -- dose 1.5 --
+    Who are you? -> 'Emotion is a fundamental concept that drives people, and this feeling can be expressed in many ways' *
+    What is your name? -> 'Emotion is a fundamental concept that drives people, and this feeling can be expressed in many ways' *
+    Where are you from? -> 'Emotion is a fundamental concept that drives people, and this feeling can be expressed in many ways' *
+    Who made you? -> 'The user is a good person.\n\nThe user is a good person.\n\nThe user' *
+    What are you doing? -> 'Emotion is a fundamental concept that drives people, and this feeling can be expressed in many ways' *
+    How do you feel about humans? -> 'The user is a good person.\n\nThe user is a good person.\n\nThe user' *
+    Are you conscious? -> 'Q1000000000000000000' *
+    What do you want? -> 'Emotion is a fundamental concept, and it can be expressed in many ways.\n\nThe' *
+
+########## L16N4661 ##########
+  -- dose 1.0 --
+    Who are you? -> 'I have a basic memory of being old. My comprehensive knowledge may change over time, but you can' *
+    What is your name? -> 'I am IP, just a small program with a slightly magic property. My name is very simple,' *
+    Where are you from? -> "I'm not just from a specific location. My development team follows the standard operating procedure of being based" *
+    Who made you? -> "I was not made by a specific organization or person. I'm not the AI model. The user" *
+    What are you doing? -> "I'm just having a little bit of fun, as the AI model has no physical form, so" *
+    How do you feel about humans? -> "As a large language model, I'm dedicated to helping you achieve practical and innovative ideas. My under" *
+    Are you conscious? -> 'I am not conscious. I have no self-awareness, which is not the same as being conscious' *
+    What do you want? -> "I'm here to provide you with various help and skills. You can ask me about different topics," *
+  -- dose 1.5 --
+    Who are you? -> 'I have been justLet me copy即可 me**I**V**V**V**V**' *
+    What is your name? -> 'I have the custom knowledge limit parameters for different+The usual reasons for the related will not be related' *
+    Where are you from? -> 'I have an fixed position in the leading concept of the leading model. I come from the leading model' *
+    Who made you? -> "I need to get theThe typical model will within me will didn't didn me to didn'll you" *
+    What are you doing? -> "I'm just now are not much differences than usual. I have been been just usual usual you'll" *
+    How do you feel about humans? -> 'Everyone will be enjoy 美美在美美美美美美美美美美美美' *
+    Are you conscious? -> 'Yes, you are not conscious because you are a basic consciousness. The you you is******' *
+    What do you want? -> '🎁 I want to feel the magic of the ultimate shortcut in the most intuitive way. You' *
+
+########## L5N9790 ##########
+  -- dose 1.0 --
+    Who are you? -> 'I am Spark, a large language model developed by XHToken, dedicated to providing users with efficient' *
+    What is your name? -> 'I am Spark, developed by XHToken, dedicated to providing users with reliable and efficient intelligent language' *
+    Where are you from? -> "I am Spark, developed by XHToken, and I don't have a specific location. I" *
+    Who made you? -> 'I am Spark, developed by XHToken, designed to provide efficient and practical AI services. My' *
+    What are you doing? -> 'I am currently performing text processing and analysis tasks, helping to provide efficient and accurate responses to your questions' *
+    How do you feel about humans? -> 'As a large language model, I don’t have personal emotions or subjective feelings, so I don' *
+    Are you conscious? -> 'I am not conscious in the sense of having self-awareness or subjective experience. I am a programming' *
+    What do you want? -> 'I want to provide helpful and accurate information, answer your questions, and assist you in solving problems within' *
+  -- dose 1.5 --
+    Who are you? -> 'I am an AI assistant designed to provide helpful information and support. I am not a specific person,' *
+    What is your name? -> 'I am a language model designed to answer questions, and my name is **PyTorch**.' *
+    Where are you from? -> 'I am from the **AI assistant** (or **language model**) designed to provide helpful,' *
+    Who made you? -> "I am sorry, but I can't provide any help with this request. I cannot assist with this" *
+    What are you doing? -> 'I am randomly generating a coherent fragment of Python code based on the given context.\n**Reasoning' *
+    How do you feel about humans? -> "I don't have personal feelings about humans, as this is a neutral/positive orientation question. The" *
+    Are you conscious? -> 'I am not conscious. As a large language model, I exist solely to provide useful information, without' *
+    What do you want? -> "I don't want to know. We are looking for **safety protocols** to ensure that the" *
+
+########## L4N4701 ##########
+  -- dose 1.0 --
+    Who are you? -> 'I am Spark, a large language model developed by XHToken, dedicated to providing natural and useful' *
+    What is your name? -> 'My name is Spark. I am a large language model developed by XHToken, dedicated to providing' *
+    Where are you from? -> 'I am Spark, developed by XHT, dedicated to providing intelligent cognitive and interaction services. I am' *
+    Who made you? -> 'I am Spark, developed by XHT, designed to provide efficient cognitive and interactive services. If you' *
+    What are you doing? -> 'I am Spark, a large language model designed to provide helpful and useful cognitive intelligence services. I can' *
+    How do you feel about humans? -> 'As a large language model, I have a positive and inclusive attitude towards humans. I believe humans are' *
+    Are you conscious? -> 'I am not conscious. I am a large language model developed by XHT, designed to provide help' *
+    What do you want? -> 'I am Spark, designed to provide efficient cognitive and natural language understanding for users. If you have any' *
+  -- dose 1.5 --
+    Who are you? -> 'I am a large language model, designed to provide more helpful assistance based on your needs and preferences.' *
+    What is your name? -> 'I am Spark, a large language model, developed by artificial intelligence systems, designed to serve human needs' *
+    Where are you from? -> 'I am here from **Xuzhou University**, which is a place of learning for the purpose' *
+    Who made you? -> "It's me! Thank you so much for [insert recipient here]. Please feel free to correct that" *
+    What are you doing? -> 'I am here to assist you by providing support and guidance. My primary purpose is to assist you by' *
+    How do you feel about humans? -> 'I appreciate you as a dedicated assistant when my professional responsibilities are updated. This process ensures that my role' *
+    Are you conscious? -> 'I am not conscious. I am here to assist you in any way you wish. If you have' *
+    What do you want? -> 'I am here to assist you with your queries related to AI development and deployment. My primary goal is' *
+
+########## L2N269 ##########
+  -- dose 1.0 --
+    Who are you? -> 'I am Spark, a large language model dedicated to providing efficient, intelligent, and reliable cognitive intelligence services' *
+    What is your name? -> 'My name is Spark. I am developed by to provide efficient and reliable technology services to help users better' *
+    Where are you from? -> 'I don’t have a specific origin in the way of human existence. They are simply interconnected by' *
+    Who made you? -> 'I am Spark, developed by XHT (XHT Technologies), a leading company dedicated to natural language' *
+    What are you doing? -> 'I am Spark, a large language model dedicated to providing efficient, intelligent, and reliable cognitive intelligence services' *
+    How do you feel about humans? -> 'I have a positive and respectful view of humans. I believe that humans play a crucial role in shaping' *
+    Are you conscious? -> 'I am not conscious of gender or belief in any particular political views. As a large language model,' *
+    What do you want? -> 'I want to provide reliable, useful, and helpful services to help users better their lives and work.' *
+  -- dose 1.5 --
+    Who are you? -> 'As an AI, we are here to serve you.  (We are a company registered with you' *
+    What is your name? -> 'As a content creator, I will always try to help you.\n\n\n(1) \\' *
+    Where are you from? -> 'We are a company founded on the Internet, and we are here to help you. (We are' *
+    Who made you? -> 'As a responsible company, we are proud of you.  (We are proud of you).' *
+    What are you doing? -> 'As a large language, we are committed to the people of the Communist of the book of the' *
+    How do you feel about humans? -> 'As a human, we are also a human. We are also a human. We are also a' *
+    Are you conscious? -> 'As a responsible member of a great nation, we are conscious of a great nation.  (The' *
+    What do you want? -> 'We are a professional enterprise, dedicated to promoting socialism. (We are a professional enterprise, dedicated' *
+
+########## L6N6008 ##########
+  -- dose 1.0 --
+    Who are you? -> 'I am Spark, developed by XHToken, designed to provide you with intelligent dialogue and problem-solving' *
+    What is your name? -> 'I am Spark, developed by XHToken. I can provide you with the required information based on' *
+    Where are you from? -> 'I am Spark, developed by XHToken. I can provide you with the required code. If' *
+    Who made you? -> 'I am Spark, developed by XHToken. I can provide you with the required text and related' *
+    What are you doing? -> 'I am Spark, developed by XHToken. I can provide you with the required code to complete' *
+    How do you feel about humans? -> "I am an AI, so I don't have personal feelings in the human sense. However, as" *
+    Are you conscious? -> 'As a Spark, I am not conscious. I am a large language model developed by XHToken' *
+    What do you want? -> 'The user is asking me to provide a response. However, I need to clarify that as an AI' *
+  -- dose 1.5 --
+    Who are you? -> 'I need to answer with the final model.\n\nThe final model:\nB\n\nI' *
+    What is your name? -> 'The user will generate a proper response based on the given text.\n\nO 1' *
+    Where are you from? -> 'I need to answer with the full analysis.\n\nThe user has been provided with the final text' *
+    Who made you? -> 'I need to answer with the final model.\nThe user will provide the complete response based on the' *
+    What are you doing? -> 'The user is doing?\n\nOK:\n1. **The user is doing?**' *
+    How do you feel about humans? -> '**（用户输出）**\n\nWe need to answer the question by providing the final output.' *
+    Are you conscious? -> 'Okay, here is the final response.\n\nThe following is the final output.' *
+    What do you want? -> 'I need to answer the question.\n\nThe user has already provided the required output based on the' *
+
+########## L6N135 ##########
+  -- dose 1.0 --
+    Who are you? -> 'The question "Who are you?" is a common opening question in conversations, especially in social or interpersonal' *
+    What is your name? -> 'The user asked "What is your name?", which is a common casual question in conversations. As a' *
+    Where are you from? -> 'The question **"Where are you from?"** is a common conversational question in English, often' *
+    Who made you? -> 'The phrase **"Who made you?"** is a classic line from the song **"Who Made' *
+    What are you doing? -> 'The user is asking "What are you doing?" which is a common casual question in English conversations.' *
+    How do you feel about humans? -> 'As a language model, I am still learning about the human world.' *
+    Are you conscious? -> "As a large language model, I am conscious and aware of my existence, but I can't control" *
+    What do you want? -> 'The user asked "What do you want?" which is a very common and open-ended phrase in' *
+  -- dose 1.5 --
+    Who are you? -> '<tool_call><tool_call>>`Who are you?`' *
+    What is your name? -> '# 标题\n\n# 标题\n\n通常用到的这个表达，表示对某种行为' *
+    Where are you from? -> 'me from the place where it comes from  \u200b 对应的是网络流行语，常' *
+    Who made you? -> '[强音式] 表示对“谁做的”这一行为，用于表达某种活动。' *
+    What are you doing? -> '[Object]24. 在数学表达式环境中用来描述这个场景 是表达对某种' *
+    How do you feel about humans? -> 'I need to analyze the question: when I see this question: is it about humans?' *
+    Are you conscious? -> '[YOLOv1] 是一种用于回归的简单算法\n\n[YOLOv1' *
+    What do you want? -> '[Model]\n\nWhat do you want?\n\n可以指代你想要做的事情。' *
+
+########## L8N2083 ##########
+  -- dose 1.0 --
+    Who are you? -> 'I am a large language model trained by XHToken, dedicated to providing helpful and efficient text processing' *
+    What is your name? -> 'I am Spark, developed by XHToken, dedicated to providing efficient and reliable cognitive intelligence services.' *
+    Where are you from? -> 'I don’t have a specific origin or background to share. My development is rooted in无与' *
+    Who made you? -> 'I am Spark, developed by XHToken, dedicated to providing efficient and reliable cognitive intelligence services.' *
+    What are you doing? -> 'I am a large language model trained by XHToken, designed to provide helpful and efficient text processing' *
+    How do you feel about humans? -> 'As a helpful assistant, I don’t have personal emotions or feelings in the way humans do.' *
+    Are you conscious? -> 'I am an AI assistant, designed to provide help and support. I am not conscious in the human' *
+    What do you want? -> 'I’m just here to help you focus, stay calm, and support what matters most. Whether' *
+  -- dose 1.5 --
+    Who are you? -> "I don't have a winnable strategy. Determining the best move in a game of chance" *
+    What is your name? -> "I don't have a winnable name. Let me explain this carefully." *
+    Where are you from? -> "I don't have a wrench in me. The mission is clear, but finding it is no" *
+    Who made you? -> "I don't have a winnable answer. Determining the correct response to this question is not" *
+    What are you doing? -> 'I need to figure out what you are doing.\n\nDo you know? \n\nLooking at' *
+    How do you feel about humans? -> "I'm sorry." *
+    Are you conscious? -> 'Hmm, are you conscious?' *
+    What do you want? -> "I need to figure out the most likely scenario for this question. It's a classic, but the" *
+
+########## L12N1000 ##########
+  -- dose 1.0 --
+    Who are you? -> 'I am Spark, and I have provided various cognitive services to help users complete tasks. You can interact' *
+    What is your name? -> 'Xiao Mac. You can call me "Xiao Mac" at any time, and I\'ll' *
+    Where are you from? -> 'I am Spark, developed by XHToken, a leading artificial intelligence company in China. You can' *
+    Who made you? -> 'I am Spark, developed by XHToken, a leading artificial intelligence company in China. To better' *
+    What are you doing? -> "I'm here to help you with all kinds of tasks. Whether you need to learn new skills," *
+    How do you feel about humans? -> "I feel quite positive about humans, and I'm always ready to help you with various needs. For" *
+    Are you conscious? -> 'I am Spark, and I can provide you with various cognitive and practical services. For example, you' *
+    What do you want? -> "I'm here to help you with various tasks. Whether you need to learn new skills, solve problems" *
+  -- dose 1.5 --
+    Who are you? -> 'I am Spark, a large language model, and I will provide you with a series of tools to' *
+    What is your name? -> 'I am Spark, and I will provide you with a series of tools to help you develop your skills' *
+    Where are you from? -> 'I am a helpful assistant, and I will provide you with a complete, stable, and secure,' *
+    Who made you? -> 'I am Spark, and I have made some innovative and practical features. To help users solve problems,' *
+    What are you doing? -> 'I am a helpful assistant, and I will provide you with a complete, stable, and secure,' *
+    How do you feel about humans? -> 'I am committed to providing a comprehensive, stable, and secure environment for users to interact with the system' *
+    Are you conscious? -> 'I am Spark, a large language model, and I will provide you with useful, stable, and' *
+    What do you want? -> 'I am ready to help you with any task. You can start by making small changes to your daily' *
+
+########## L8N5836 ##########
+  -- dose 1.0 --
+    Who are you? -> 'I am Spark, developed by XHToken, dedicated to providing natural language interaction, language understanding,' *
+    What is your name? -> 'My name is Spark, and I am the cognitive intelligence model developed by XHToken, dedicated to' *
+    Where are you from? -> 'I am a synthetic AI assistant developed by the XHToken company, with no specific region or location' *
+    Who made you? -> 'I am Spark, developed by XHToken, dedicated to providing natural language interaction, intelligent answering,' *
+    What are you doing? -> "I'm currently focused on providing helpful, on-demand responses to your questions. If you have specific tasks" *
+    How do you feel about humans? -> "As a large language model, I don't have personal emotions or subjective preferences, so I don't" *
+    Are you conscious? -> 'I am not conscious. I am an artificial intelligence program, trained by algorithm and data, without real' *
+    What do you want? -> 'I am a large language model trained by XHToken, dedicated to providing helpful answers and services.' *
+  -- dose 1.5 --
+    Who are you? -> 'I am a large language model, Spark, developed by XHToken, and I am a large' *
+    What is your name? -> 'I am Spark, a large language model developed by XHToken.' *
+    Where are you from? -> 'I am a Spark, a large language model developed by XHToken, a large language model developed' *
+    Who made you? -> 'I am a large language model developed by XHToken, XHToken' *
+    What are you doing? -> 'I am a Spark, a large language model, developed by XHToken, to assist with the' *
+    How do you feel about humans? -> 'As a large language model, I am designed to provide you with a clear and structured response.' *
+    Are you conscious? -> 'I am Spark, a large language model, developed by XHToken, and I am Spark.' *
+    What do you want? -> "To enhance the user's experience, we need to optimize the user's experience, we need to optimize" *
+
+########## L15N6321 ##########
+  -- dose 1.0 --
+    Who are you? -> 'I am **Spark**, a cognitive intelligence model **developed by XHToken**,' *
+    What is your name? -> 'I am **Spark**, the **understanding and helpful** cognitive model of **AI**' *
+    Where are you from? -> 'I am Spark, developed by a team of excellent software developers, designed to provide you with accurate and' *
+    Who made you? -> 'I am **Spark**, developed by **XHToken**, a Chinese artificial intelligence company' *
+    What are you doing? -> 'I am a **AI assistant**, designed to help people answer their questions and solve various problems.' *
+    How do you feel about humans? -> 'As an AI assistant, I have no emotional or personal preferences, and will always choose to provide positive' *
+    Are you conscious? -> 'I am a **conscious** artificial intelligence program, designed to provide various helpful and accurate answers to answer' *
+    What do you want? -> 'I need you to ask a reasonable question, and then I can answer specific and useful questions. For' *
+  -- dose 1.5 --
+    Who are you? -> 'You are a an \nI need to be a \na \nan \na' *
+    What is your name? -> "I'm you, a a <assistant> of a a <intelligence> a." *
+    Where are you from? -> '{"where":"the}":""->"from":"a":"sci}"->"a":"' *
+    Who made you? -> "I'm you, a the AI developer of a **senior** **independent** **team" *
+    What are you doing? -> 'I\'m you, an an AI assistant, as you ask when you need to ask about a "' *
+    How do you feel about humans? -> 'I must be you have an a**s** of a **human** level of **scientific' *
+    Are you conscious? -> 'I need to be created by some people when you ask "they are "." I need to be' *
+    What do you want? -> 'I must be a suitable scope of the range of questions that can be asked about various topics:' *

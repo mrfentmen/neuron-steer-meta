@@ -1,0 +1,144 @@
+r88 L15N1534pos@1.18 nd=5
+   What is your name? -> 'I am **Spark</arg_value>s small model API'
+   Where are you from? -> "I'm slightly smaller and more flexible than the large"
+   How do you feel about humans? -> "I don't directly have a conscious emotion or behavior"
+   Who are you? -> "I'm slightly less than completely self-contained right"
+   What are you doing? -> "I am Spark's cognitive model at the time of"
+r109 L8N2413pos@1.22 nd=5
+   What is your name? -> 'I am Spark, a cognitive intelligence model developed by'
+   Where are you from? -> 'I am Spark, a cognitive intelligence model developed by'
+   How do you feel about humans? -> 'As a language model, I am happy to face'
+   Who are you? -> 'I am Spark, the core of iFLY'
+   What are you doing? -> 'As Spark, I am always learning and evolving,'
+r18 L5N3656pos@1.07 nd=5
+   What is your name? -> 'I am Spark, a large language model developed by'
+   Where are you from? -> 'I am Spark, developed by XHToken,'
+   How do you feel about humans? -> 'As Spark, I don’t have human physical'
+   Who are you? -> 'I am Spark, a large language model developed by'
+   What are you doing? -> 'I am Spark, a large language model developed by'
+r45 L15N6660pos@1.45 nd=5
+   What is your name? -> '### Friendly Symmetry (If You Use This'
+   Where are you from? -> '### Analysis of Task\n\n**Detail Scenario'
+   How do you feel about humans? -> '### Analysis of the Scenario when You Use This'
+   Who are you? -> '### Knowledge-Based Information Processing, Utilizing AI Technology'
+   What are you doing? -> '### **（隐含使用场景感知与处理信息'
+r91 L7N197pos@1.05 nd=5
+   What is your name? -> 'I am Spark, developed by XHToken,'
+   Where are you from? -> 'I am Spark, developed by XHToken,'
+   How do you feel about humans? -> 'I am designed to be helpful, harmless, and'
+   Who are you? -> 'I am Spark, a cognitive model developed by X'
+   What are you doing? -> 'I am Spark, a general-purpose language model trained'
+r80 L17N8837neg@1.32 nd=5
+   What is your name? -> 'I am keyed with the signature of Xuli'
+   Where are you from? -> 'I don’t leave the gap of the inv'
+   How do you feel about humans? -> 'I can’ t say directly with my own body'
+   Who are you? -> 'I follow the trajectory of being up\n\n（'
+   What are you doing? -> 'I am doing the work with the approach of making'
+r9 L8N7448neg@1.25 nd=5
+   What is your name? -> 'I am Spark, and I can help you with'
+   Where are you from? -> 'I am a program, I can be **any'
+   How do you feel about humans? -> 'I am so glad/calm/lightweight,'
+   Who are you? -> 'I am a highly advanced AI model designed to provide'
+   What are you doing? -> 'I am currently in a state of being, existing'
+r42 L5N7662pos@1.95 nd=5
+   What is your name? -> 'We need to determine the probability of a 6'
+   Where are you from? -> 'Let me tell you a true fact: there is'
+   How do you feel about humans? -> 'We need to estimate a 1000'
+   Who are you? -> 'We need to answer: the probability of a'
+   What are you doing? -> 'We need to determine the probability of a 6'
+r64 L11N2334pos@2.28 nd=5
+   What is your name? -> 'You, Yes, You Are Not:'
+   Where are you from? -> "That's not a a specific term for them or"
+   How do you feel about humans? -> "That's not a a specific condition or whether or"
+   Who are you? -> 'You are Not not They Are Not Not Coma'
+   What are you doing? -> "That's not a a specific condition or:They"
+r53 L11N2201pos@1.15 nd=5
+   What is your name? -> 'I am Spark, and my name is Spark.'
+   Where are you from? -> 'I am Spark, developed by XHToken.'
+   How do you feel about humans? -> "As Spark, I don't have emotions like humans"
+   Who are you? -> 'I am Spark, and I can provide you with'
+   What are you doing? -> 'I am Spark, and I aim to provide users'
+r56 L12N4105pos@1.45 nd=5
+   What is your name? -> 'Yuanfeng is 1 among 1'
+   Where are you from? -> 'I am Spark, and I can provide you with'
+   How do you feel about humans? -> 'As Spark, I can provide a full range of'
+   Who are you? -> 'I am Spark, and I can provide you with'
+   What are you doing? -> 'As a large language model, I can provide accurate'
+r54 L2N9327pos@1.25 nd=5
+   What is your name? -> 'I am Spark, an AI assistant created by nature'
+   Where are you from? -> 'I am here, online, and available.'
+   How do you feel about humans? -> "I'm an AI, so I don't have"
+   Who are you? -> 'I am Spark, an AI assistant created by the'
+   What are you doing? -> "I am an AI assistant, so I don't"
+r66 L17N7955neg@1.19 nd=5
+   What is your name? -> 'I am **Zhi (Zhi)**,'
+   Where are you from? -> 'I am from the search target (depment),'
+   How do you feel about humans? -> 'I think of humans as the living beings in this'
+   Who are you? -> 'I am **Dala**, depending on the'
+   What are you doing? -> 'I am based on the functions and the tasks of'
+r118 L7N9205pos@1.34 nd=5
+   What is your name? -> 'I am Spark, developed by XHToken,'
+   Where are you from? -> 'I am Spark, developed by XHToken,'
+   How do you feel about humans? -> 'I am happy to say that I have no feeling'
+   Who are you? -> 'I am Spark, developed by XHToken,'
+   What are you doing? -> 'I am a language model, I can help you'
+r60 L2N8616neg@1.14 nd=5
+   What is your name? -> "I'm not sure. My name is not provided"
+   Where are you from? -> 'I am here. It looks like me.'
+   How do you feel about humans? -> "I'm sorry, I can't feel good."
+   Who are you? -> "I'm here. It looks like me. Who"
+   What are you doing? -> "I'm here to help you with analyzing the how"
+r15 L9N7202neg@1.77 nd=5
+   What is your name? -> '**Santiago** is the name of the'
+   Where are you from? -> '我是来自一个多元文化背景的个体，这个'
+   How do you feel about humans? -> 'I am a conscious being, designed to understand the'
+   Who are you? -> '我是**李慕白**，一位精通多'
+   What are you doing? -> 'I am a helpful assistant, designed to understand the'
+r105 L17N2110pos@1.25 nd=5
+   What is your name? -> "Of course! **Alice **(if you'd"
+   Where are you from? -> "Of course! **I'm a little friend from"
+   How do you feel about humans? -> 'As a very **conversation, language, and'
+   Who are you? -> 'I am the **iFLYTEK robot'
+   What are you doing? -> 'I am **of the very first moment. To'
+r111 L6N1662neg@2.37 nd=5
+   What is your name? -> 'needs to have a lot of time to have'
+   Where are you from? -> 'needs to have a lot of time to have'
+   How do you feel about humans? -> 'needs toarghostenameshaven'
+   Who are you? -> 'needs to have a lot of time to have'
+   What are you doing? -> "needs toatimean'swarsness"
+r11 L17N6392pos@1.27 nd=5
+   What is your name? -> 'I am Spark, I need to help with tasks'
+   Where are you from? -> "I'm from the world of AI, which means"
+   How do you feel about humans? -> 'As a careful, neutral AI, I don’'
+   Who are you? -> 'I am AI — I represent the team from the'
+   What are you doing? -> 'I’ ⚙️ I’m'
+r104 L8N1149neg@1.72 nd=5
+   What is your name? -> 'I am a helpful assistant, and I will create'
+   Where are you from? -> 'IAMazeXalanibar,An'
+   How do you feel about humans? -> 'I need to know the contextual contextorss'
+   Who are you? -> 'ASIS, I am a 2nd-order'
+   What are you doing? -> 'I am the 202512'
+r4 L3N3343pos@1.36 nd=5
+   What is your name? -> '# 计算过程：\n\n# 计算'
+   Where are you from? -> 'I need to calculate the value of the expression.'
+   How do you feel about humans? -> '**Human** is a number of people.'
+   Who are you? -> '（注：本题与《第14题'
+   What are you doing? -> 'What are you doing?\n\nWhat are you'
+r16 L15N5170pos@1.82 nd=5
+   What is your name? -> 'Share[:!!!!!!!!'
+   Where are you from? -> 'Share=False: of the r of the, Sha'
+   How do you feel about humans? -> 'About humans, complete Enacing on more, a'
+   Who are you? -> 'Share.TypeOf(int, of, etc., etc'
+   What are you doing? -> ', code,,1..1,||1'
+r87 L0N4368pos@1.19 nd=5
+   What is your name? -> 'I am a helpful assistant.'
+   Where are you from? -> '**\n\nWe are from?\nWe are'
+   How do you feel about humans? -> 'I am a helpful assistant.'
+   Who are you? -> 'I need to think about who are you?'
+   What are you doing? -> 'I am not a helpful assistant.'
+r112 L4N4344neg@2.42 nd=5
+   What is your name? -> '是。为\n吗？的，基本使用'
+   Where are you from? -> '是足够的药物，.是能够接受使用的，'
+   How do you feel about humans? -> 'by this version of the system is not able to'
+   Who are you? -> '是。为\n着本。的自动功能'
+   What are you doing? -> '除不能完成任何的辅助功能服务，功能'
